@@ -1,0 +1,349 @@
+/* Chat sidebar animations */
+.chat-sidebar {
+  transition: transform 0.3s ease-in-out;
+}
+
+.chat-sidebar-open {
+  transform: translateX(0);
+}
+
+.chat-sidebar-closed {
+  transform: translateX(-100%);
+}
+
+/* Chat history item hover effects */
+.chat-history-item {
+  transition: all 0.2s ease-in-out;
+}
+
+.chat-history-item:hover {
+  transform: translateX(2px);
+}
+
+.chat-history-item.active {
+  background: linear-gradient(135deg, rgba(139, 69, 19, 0.1), rgba(160, 82, 45, 0.1));
+}
+
+/* AI Assistant layout improvements */
+.ai-assistant {
+  height: 100vh;
+  overflow: hidden;
+}
+
+@media (max-width: 1024px) {
+  .ai-assistant .chat-sidebar {
+    position: fixed;
+    z-index: 50;
+  }
+}
+
+/* Markdown content in AI messages */
+.message-bubble .prose {
+  color: inherit;
+  max-width: none;
+}
+
+.message-bubble .prose p {
+  margin: 0 0 0.75rem 0;
+  line-height: 1.5;
+}
+
+.message-bubble .prose p:last-child {
+  margin-bottom: 0;
+}
+
+.message-bubble .prose ul {
+  margin: 0 0 0.75rem 0;
+  padding-left: 1rem;
+}
+
+.message-bubble .prose li {
+  margin: 0.25rem 0;
+  line-height: 1.4;
+}
+
+.message-bubble .prose strong {
+  font-weight: 600;
+  color: inherit;
+}
+
+.message-bubble .prose em {
+  font-style: italic;
+  color: inherit;
+}
+
+.message-bubble .prose code {
+  font-size: 0.85em;
+  font-family: ui-monospace, SFMono-Regular, "SF Mono", Monaco, Menlo, Consolas, monospace;
+}
+
+.message-bubble .prose h1,
+.message-bubble .prose h2,
+.message-bubble .prose h3,
+.message-bubble .prose h4,
+.message-bubble .prose h5,
+.message-bubble .prose h6 {
+  margin: 0 0 0.5rem 0;
+  font-weight: 600;
+  line-height: 1.3;
+}
+/* ==========================
+   AI Assistant Page Layout (Premium 2026)
+   ========================== */
+
+.ai-page-layout {
+  display: flex;
+  gap: 20px;
+  padding: 16px;
+  height: calc(100vh - 140px - env(safe-area-inset-bottom));
+  max-width: 1600px;
+  margin: 0 auto;
+}
+
+/* AI History Sidebar */
+.ai-history-panel {
+  width: 280px;
+  flex-shrink: 0;
+  background: rgba(255, 255, 255, 0.03);
+  backdrop-filter: blur(40px) saturate(140%);
+  -webkit-backdrop-filter: blur(40px) saturate(140%);
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  border-radius: 24px;
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+}
+
+.theme-app-light .ai-history-panel,
+.theme-standard-light .ai-history-panel {
+  background: rgba(255, 255, 255, 0.8);
+  border: 1px solid rgba(255, 255, 255, 0.2);
+  backdrop-filter: blur(40px) saturate(150%);
+  -webkit-backdrop-filter: blur(40px) saturate(150%);
+  box-shadow: 0 4px 24px rgba(0, 0, 0, 0.06);
+}
+
+.theme-app-dark .ai-history-panel,
+.theme-standard-dark .ai-history-panel {
+  background: rgba(0, 0, 0, 0.3);
+  border: 1px solid rgba(255, 255, 255, 0.05);
+}
+
+/* AI Main Chat Window */
+.ai-chat-window {
+  flex: 1;
+  background: rgba(255, 255, 255, 0.04);
+  backdrop-filter: blur(25px) saturate(140%);
+  -webkit-backdrop-filter: blur(25px) saturate(140%);
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  border-radius: 32px;
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+  position: relative;
+}
+
+.theme-app-light .ai-chat-window,
+.theme-standard-light .ai-chat-window {
+  background: rgba(255, 255, 255, 0.8);
+  border: 1px solid rgba(255, 255, 255, 0.2);
+  backdrop-filter: blur(40px) saturate(150%);
+  -webkit-backdrop-filter: blur(40px) saturate(150%);
+  box-shadow: 0 8px 32px rgba(0, 0, 0, 0.06);
+}
+
+.theme-app-dark .ai-chat-window,
+.theme-standard-dark .ai-chat-window {
+  background: rgba(0, 0, 0, 0.25);
+  border: 1px solid rgba(255, 255, 255, 0.05);
+}
+
+/* AI Chat Header */
+.ai-chat-header {
+  padding: 16px 24px;
+  background: rgba(255, 255, 255, 0.06);
+  backdrop-filter: blur(40px);
+  -webkit-backdrop-filter: blur(40px);
+  border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.theme-app-light .ai-chat-header,
+.theme-standard-light .ai-chat-header {
+  background: rgba(255, 255, 255, 0.5);
+  backdrop-filter: blur(40px);
+  -webkit-backdrop-filter: blur(40px);
+  border-bottom: 1px solid rgba(255, 255, 255, 0.2);
+}
+
+/* AI Messages Container */
+.ai-messages-container {
+  flex: 1;
+  overflow-y: auto;
+  padding: 24px;
+  padding-bottom: 100px;
+}
+
+/* AI Message Bubbles */
+.ai-message-bubble {
+  max-width: 75%;
+  padding: 14px 18px;
+  margin: 8px 0;
+  border-radius: 18px;
+  line-height: 1.5;
+}
+
+.ai-message-bubble.user {
+  background: linear-gradient(135deg, #8B7355 0%, #6B5344 100%);
+  color: white;
+  margin-left: auto;
+  border-bottom-right-radius: 4px;
+}
+
+.ai-message-bubble.assistant {
+  background: rgba(255, 255, 255, 0.08);
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  box-shadow: 0 0 20px rgba(255, 255, 255, 0.03);
+  color: var(--text-primary);
+  margin-right: auto;
+  border-bottom-left-radius: 4px;
+}
+
+.theme-app-light .ai-message-bubble.assistant,
+.theme-standard-light .ai-message-bubble.assistant {
+  background: rgba(255, 255, 255, 0.8);
+  backdrop-filter: blur(20px);
+  -webkit-backdrop-filter: blur(20px);
+  border: 1px solid rgba(255, 255, 255, 0.3);
+  box-shadow: 0 4px 16px rgba(0, 0, 0, 0.04);
+}
+
+/* AI Input Container - Floating */
+.ai-input-container {
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  right: 0;
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  z-index: 20;
+  pointer-events: none; /* Let clicks pass through to background if needed, but inner has pointer-events: auto */
+}
+
+.ai-input-container > * {
+  pointer-events: auto; /* Re-enable for the actual bar */
+}
+
+.theme-app-light .ai-input-container,
+.theme-standard-light .ai-input-container {
+  background: transparent;
+  backdrop-filter: none;
+  border: none;
+  box-shadow: none;
+}
+
+.ai-input-container input {
+  flex: 1;
+  background: transparent;
+  border: none;
+  outline: none;
+  color: var(--text-primary);
+  font-size: 0.95rem;
+}
+
+.ai-input-container input::placeholder {
+  color: var(--text-secondary);
+}
+
+/* AI Thinking Animation */
+/* AI Thinking Animation - Bouncing Dots */
+@keyframes ai-bounce {
+
+  0%,
+  80%,
+  100% {
+    transform: translateY(0);
+    opacity: 0.4;
+  }
+
+  40% {
+    transform: translateY(-8px);
+    opacity: 1;
+  }
+}
+
+@keyframes ai-glow {
+
+  0%,
+  100% {
+    box-shadow: 0 0 4px currentColor;
+  }
+
+  50% {
+    box-shadow: 0 0 12px currentColor, 0 0 20px currentColor;
+  }
+}
+
+.ai-thinking-indicator {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  padding: 16px 20px;
+}
+
+.ai-thinking-indicator span {
+  width: 10px;
+  height: 10px;
+  background: linear-gradient(135deg, var(--brown-400), var(--brown-600));
+  border-radius: 50%;
+  animation: ai-bounce 1.2s ease-in-out infinite;
+  box-shadow: 0 2px 8px rgba(139, 90, 43, 0.3);
+}
+
+.ai-thinking-indicator span:nth-child(1) {
+  animation-delay: 0s;
+}
+
+.ai-thinking-indicator span:nth-child(2) {
+  animation-delay: 0.15s;
+}
+
+.ai-thinking-indicator span:nth-child(3) {
+  animation-delay: 0.3s;
+}
+
+/* Dark mode thinking dots */
+.dark .ai-thinking-indicator span {
+  background: linear-gradient(135deg, #60a5fa, #a78bfa);
+  box-shadow: 0 2px 8px rgba(96, 165, 250, 0.4);
+}
+
+/* Rose theme thinking dots */
+.rose .ai-thinking-indicator span {
+  background: linear-gradient(135deg, #f472b6, #fb7185);
+  box-shadow: 0 2px 8px rgba(244, 114, 182, 0.4);
+}
+
+/* Mobile AI Layout */
+@media (max-width: 768px) {
+  .ai-page-layout {
+    flex-direction: column;
+    padding: 12px;
+  }
+
+  .ai-history-panel {
+    display: none;
+  }
+
+  .ai-chat-window {
+    border-radius: 24px;
+  }
+
+  .ai-input-container {
+    width: calc(100% - 32px);
+    bottom: 16px;
+  }
+}

@@ -1,0 +1,206 @@
+/* ==========================
+   Landing Page - Premium Glass (matching nav pill style)
+   ========================== */
+.landing-glass-card {
+  position: relative;
+  background: rgba(255, 255, 255, 0.06);
+  border: 1px solid rgba(255, 255, 255, 0.12);
+  backdrop-filter: blur(25px) saturate(140%);
+  -webkit-backdrop-filter: blur(25px) saturate(140%);
+  border-radius: 20px;
+  box-shadow:
+    0 8px 32px rgba(0, 0, 0, 0.12),
+    inset 0 1px 0 rgba(255, 255, 255, 0.08);
+  overflow: hidden;
+  transition: transform 0.4s cubic-bezier(0.34, 1.56, 0.64, 1), box-shadow 0.3s ease, border-color 0.3s ease;
+}
+
+.landing-glass-card:hover {
+  box-shadow:
+    0 20px 50px rgba(0, 0, 0, 0.2),
+    0 8px 20px rgba(0, 0, 0, 0.1),
+    inset 0 1px 0 rgba(255, 255, 255, 0.15);
+  border-color: var(--accent, rgba(139, 94, 60, 0.35));
+  transform: translateY(-8px) scale(1.02);
+}
+
+/* Icon container bounce on card hover */
+.landing-glass-card:hover .bg-gradient-brown {
+  transform: translateY(-4px) scale(1.1);
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.25);
+  transition: transform 0.35s cubic-bezier(0.34, 1.56, 0.64, 1), box-shadow 0.3s ease;
+}
+
+.landing-glass-card .bg-gradient-brown {
+  transition: transform 0.35s cubic-bezier(0.34, 1.56, 0.64, 1), box-shadow 0.3s ease;
+}
+
+/* Title color shift on hover */
+.landing-glass-card:hover h3 {
+  color: var(--accent, #8B5E3C);
+  transition: color 0.3s ease;
+}
+
+/* Respect reduced motion */
+@media (prefers-reduced-motion: reduce) {
+
+  .landing-glass-card,
+  .landing-glass-card .bg-gradient-brown {
+    transition: none !important;
+  }
+
+  .landing-glass-card:hover,
+  .landing-glass-card:hover .bg-gradient-brown {
+    transform: none !important;
+  }
+}
+
+/* Rotating shine effect for landing cards */
+.landing-glass-card::before {
+  content: "";
+  position: absolute;
+  top: -50%;
+  left: -50%;
+  width: 200%;
+  height: 200%;
+  background: conic-gradient(from 0deg,
+      rgba(255, 255, 255, 0.12),
+      transparent 30%,
+      rgba(255, 255, 255, 0.12) 60%,
+      transparent 90%);
+  animation: rotateShine 10s linear infinite;
+  filter: brightness(1.2);
+  pointer-events: none;
+  z-index: 0;
+}
+
+/* Card content above the shine */
+.landing-glass-card>* {
+  position: relative;
+  z-index: 1;
+}
+
+/* Light theme tuning */
+.theme-app-light .landing-glass-card,
+.theme-standard-light .landing-glass-card {
+  background: rgba(255, 255, 255, 0.45);
+  border: 1px solid rgba(0, 0, 0, 0.06);
+  box-shadow:
+    0 8px 32px rgba(0, 0, 0, 0.06),
+    inset 0 1px 0 rgba(255, 255, 255, 0.6);
+}
+
+.theme-app-light .landing-glass-card::before,
+.theme-standard-light .landing-glass-card::before {
+  background: conic-gradient(from 0deg,
+      rgba(0, 0, 0, 0.04),
+      transparent 30%,
+      rgba(0, 0, 0, 0.04) 60%,
+      transparent 90%);
+}
+
+/* Dark theme tuning */
+.theme-app-dark .landing-glass-card {
+  background: linear-gradient(to bottom right, rgba(67, 48, 43, 0.6), rgba(15, 23, 42, 0.6), rgba(132, 99, 88, 0.6));
+  backdrop-filter: blur(20px) saturate(150%);
+  -webkit-backdrop-filter: blur(20px) saturate(150%);
+  /* from-brown-900 via-silver-900 to-brown-800 */
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  box-shadow:
+    0 8px 32px rgba(0, 0, 0, 0.25),
+    inset 0 1px 0 rgba(255, 255, 255, 0.06);
+}
+
+.theme-standard-dark .landing-glass-card {
+  background: rgba(255, 255, 255, 0.06);
+  border: 1px solid rgba(129, 140, 248, 0.15);
+  box-shadow:
+    0 8px 32px rgba(0, 0, 0, 0.3),
+    inset 0 1px 0 rgba(255, 255, 255, 0.08);
+}
+
+/* Standard Dark: force readable text inside landing feature cards */
+.theme-standard-dark .landing-glass-card h3 {
+  color: #F5F5F5 !important;
+}
+
+.theme-standard-dark .landing-glass-card p {
+  color: #C0C0C0 !important;
+}
+
+.theme-standard-dark .landing-glass-card:hover {
+  border-color: rgba(129, 140, 248, 0.4);
+}
+
+/* App Dark: accent-tinted hover glow */
+.theme-app-dark .landing-glass-card:hover {
+  border-color: rgba(196, 149, 106, 0.4);
+}
+
+/* Rose: pink-tinted hover glow */
+.theme-rose-light .landing-glass-card:hover {
+  border-color: rgba(255, 133, 161, 0.45);
+}
+
+/* Rose theme tuning */
+.theme-rose-light .landing-glass-card {
+  background: rgba(255, 240, 245, 0.3);
+  border: 1px solid rgba(255, 182, 193, 0.25);
+  box-shadow:
+    0 8px 32px rgba(255, 105, 135, 0.08),
+    inset 0 1px 0 rgba(255, 255, 255, 0.5);
+}
+
+.theme-rose-light .landing-glass-card::before {
+  background: conic-gradient(from 0deg,
+      rgba(255, 182, 193, 0.15),
+      transparent 30%,
+      rgba(255, 182, 193, 0.15) 60%,
+      transparent 90%);
+}
+
+/* Static glass card (Login/Signup forms) — no hover animation */
+.landing-glass-card-static {
+  position: relative;
+  background: rgba(255, 255, 255, 0.06);
+  border: 1px solid rgba(255, 255, 255, 0.12);
+  backdrop-filter: blur(25px) saturate(140%);
+  -webkit-backdrop-filter: blur(25px) saturate(140%);
+  border-radius: 20px;
+  box-shadow:
+    0 8px 32px rgba(0, 0, 0, 0.12),
+    inset 0 1px 0 rgba(255, 255, 255, 0.08);
+  overflow: hidden;
+}
+
+.landing-glass-card-static>* {
+  position: relative;
+  z-index: 1;
+}
+
+/* Light theme tuning for static cards */
+.theme-app-light .landing-glass-card-static,
+.theme-standard-light .landing-glass-card-static {
+  background: rgba(255, 255, 255, 0.45);
+  border: 1px solid rgba(0, 0, 0, 0.06);
+  box-shadow:
+    0 8px 32px rgba(0, 0, 0, 0.06),
+    inset 0 1px 0 rgba(255, 255, 255, 0.6);
+}
+
+.theme-app-dark .landing-glass-card-static {
+  background: linear-gradient(to bottom right, rgba(67, 48, 43, 0.6), rgba(15, 23, 42, 0.6), rgba(132, 99, 88, 0.6));
+  backdrop-filter: blur(20px) saturate(150%);
+  -webkit-backdrop-filter: blur(20px) saturate(150%);
+  border: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+.theme-standard-dark .landing-glass-card-static {
+  background: rgba(255, 255, 255, 0.06);
+  border: 1px solid rgba(129, 140, 248, 0.15);
+}
+
+.theme-rose-light .landing-glass-card-static {
+  background: rgba(255, 240, 245, 0.3);
+  border: 1px solid rgba(255, 182, 193, 0.25);
+}

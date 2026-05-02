@@ -1,0 +1,256 @@
+/* Standard Theme System */
+.theme-standard-light {
+  --bg-primary: #ffffff;
+  --bg-secondary: #f8f8f8;
+  --bg-tertiary: #f0f0f0;
+  --text-primary: #000000;
+  --text-secondary: #333333;
+  --text-tertiary: #666666;
+  --border-primary: #e0e0e0;
+  --border-secondary: #c0c0c0;
+  --accent-primary: #8B4513;
+  --accent-secondary: #C0C0C0;
+  --success: #000000;
+  --warning: #8B4513;
+  --error: #000000;
+}
+
+.theme-standard-dark {
+  --bg-primary: #000000;
+  --bg-secondary: #1a1a1a;
+  --bg-tertiary: #2a2a2a;
+  --text-primary: #ffffff;
+  --text-secondary: #cccccc;
+  --text-tertiary: #999999;
+  --border-primary: #333333;
+  --border-secondary: #555555;
+  --accent-primary: #8B4513;
+  /* Match standard light brown for buttons */
+  --accent-secondary: #C0C0C0;
+  /* Gray secondary */
+  --success: #ffffff;
+  --warning: #C0C0C0;
+  --error: #ffffff;
+}
+
+/* ==========================
+   Theme Variables (4 themes)
+   ========================== */
+
+/* App Themes - Brown + Silver + Liquid Glass (2026 Redesign) */
+.theme-app-light {
+  --primary-color: #8B5E3C;
+  --secondary-color: #C0C0C0;
+  --accent-color: #8B5E3C;
+  --bg-gradient: linear-gradient(120deg, #F5F5F5, #E8E8E8);
+  /* Glass */
+  --glass-bg: rgba(255, 255, 255, 0.06);
+  --glass-border: rgba(139, 94, 60, 0.08);
+  /* Solid inputs */
+  --input-bg: #f5f5f5;
+  --input-border: #e0e0e0;
+  /* Text */
+  --text-primary: #1a1207;
+  --text-secondary: #4A3728;
+  --text-tertiary: #6B5B4E;
+  /* Surface hierarchy (shared with standard/rose) */
+  --bg-primary: #F5F5F5;
+  --bg-secondary: #FFFFFF;
+  --bg-tertiary: #EEEBE6;
+  /* Unified tokens */
+  --bg: #F5F5F5;
+  --surface: #FFFFFF;
+  --text: #1a1207;
+  --muted: #6B5B4E;
+  --border: #E0D5CC;
+  --accent: #8B5E3C;
+  --accent-contrast: #FFFFFF;
+  --danger: #DC2626;
+  --success: #16A34A;
+}
+
+.theme-app-dark {
+  --primary-color: #8B5E3C;
+  --secondary-color: #C0C0C0;
+  --accent-color: #C4956A;
+  --bg-gradient: linear-gradient(120deg, #000000, #1a1a1a);
+  /* Glass */
+  --glass-bg: rgba(255, 255, 255, 0.06);
+  --glass-border: rgba(196, 149, 106, 0.12);
+  /* Solid inputs */
+  --input-bg: #1a1a1a;
+  --input-border: #333333;
+  /* Text */
+  --text-primary: #F5F0EB;
+  --text-secondary: #D4B896;
+  --text-tertiary: #B8A99A;
+  /* Surface hierarchy (shared with standard/rose) */
+  --bg-primary: #0a0a0a;
+  --bg-secondary: #1a1610;
+  --bg-tertiary: #2a241c;
+  /* Unified tokens */
+  --bg: #0a0a0a;
+  --surface: #1a1610;
+  --text: #F5F0EB;
+  --muted: #B8A99A;
+  --border: #3D3229;
+  --accent: #C4956A;
+  --accent-contrast: #1a1207;
+  --danger: #EF4444;
+  --success: #22C55E;
+}
+
+/* Standard Themes - Black + White + Liquid Glass */
+.theme-standard-light {
+  --primary-color: #000000;
+  --secondary-color: #FFFFFF;
+  --accent-color: #6366F1;
+  --bg-gradient: linear-gradient(120deg, #FFFFFF, #F0F0F0);
+  /* Glass */
+  --glass-bg: rgba(255, 255, 255, 0.06);
+  --glass-border: rgba(0, 0, 0, 0.04);
+  /* Solid inputs */
+  --input-bg: #ffffff;
+  --input-border: #e5e5e5;
+  /* Text */
+  --text-primary: #111111;
+  --text-secondary: #555555;
+  --text-tertiary: #777777;
+  /* Unified tokens */
+  --bg: #FFFFFF;
+  --surface: #FAFAFA;
+  --text: #111111;
+  --muted: #777777;
+  --border: #E5E5E5;
+  --accent: #6366F1;
+  --accent-contrast: #FFFFFF;
+  --danger: #DC2626;
+  --success: #16A34A;
+}
+
+.theme-standard-dark {
+  --primary-color: #A5B4FC;
+  --secondary-color: #000000;
+  --accent-color: #818CF8;
+  --bg-gradient: linear-gradient(120deg, #0b0b0b, #151515);
+  /* Glass */
+  --glass-bg: rgba(255, 255, 255, 0.07);
+  --glass-border: rgba(129, 140, 248, 0.12);
+  /* Solid inputs */
+  --input-bg: #1a1a1a;
+  --input-border: #333333;
+  /* Text — boosted for readability */
+  --text-primary: #F5F5F5;
+  --text-secondary: #C0C0C0;
+  --text-tertiary: #8E8E8E;
+  /* Unified tokens */
+  --bg: #0b0b0b;
+  --surface: #1c1c1c;
+  --text: #F5F5F5;
+  --muted: #B0B0B0;
+  --border: #333333;
+  --accent: #818CF8;
+  --accent-contrast: #0b0b0b;
+  --danger: #EF4444;
+  --success: #22C55E;
+}
+
+/* ==========================
+   Rose Glass Theme - Premium Pink Glassmorphism (2026)
+   - Soft blush/rose backgrounds with rose-gold accents
+   - Dark cocoa text for elegant readability
+   - High saturation glass for pink pop effect
+   ========================== */
+.theme-rose-light {
+  /* Core colors */
+  --primary-color: #FF85A1;
+  --secondary-color: #FFC1CC;
+  --accent-color: #FF85A1;
+
+  /* Background - Soft blush to rose gradient */
+  --bg-gradient: linear-gradient(135deg, #FFF5F7 0%, #FCE4EC 50%, #FFF0F5 100%);
+
+  /* Glass - Pinkish tint with rose-gold stroke */
+  --glass-bg: rgba(255, 240, 245, 0.15);
+  --glass-border: rgba(255, 182, 193, 0.3);
+
+  /* Solid inputs - Soft pink tones */
+  --input-bg: #FFF8FA;
+  --input-border: #FFD1DC;
+
+  /* Text - Dark cocoa/berry for contrast */
+  --text-primary: #3A2028;
+  --text-secondary: #6B4A52;
+  --text-tertiary: #8B6B73;
+
+  /* Additional standard variables */
+  --bg-primary: #FFF5F7;
+  --bg-secondary: #FFF0F5;
+  --bg-tertiary: #FFE4EC;
+  --border-primary: #FFD1DC;
+  --border-secondary: #FFC1CC;
+  --accent-primary: #FF85A1;
+  --accent-secondary: #FFB6C1;
+
+  /* Unified tokens */
+  --bg: #FFF5F7;
+  --surface: #FFFFFF;
+  --surface-2: #FFF0F5;
+  --text: #3A2028;
+  --muted: #8B6B73;
+  --border: #FFD1DC;
+  --accent: #FF85A1;
+  --accent-contrast: #FFFFFF;
+  --danger: #D64D6A;
+  --success: #4A8B5E;
+  --warning: #FF85A1;
+  --error: #D64D6A;
+}
+
+.theme-rose-dark {
+  /* Core colors */
+  --primary-color: #FF85A1;
+  --secondary-color: #3A2028;
+  --accent-color: #FF85A1;
+
+  /* Background - Dark berry/cocoa gradient */
+  --bg-gradient: linear-gradient(135deg, #1A0A0F 0%, #2D141C 50%, #1A0A0F 100%);
+
+  /* Glass - Dark pinkish tint */
+  --glass-bg: rgba(58, 32, 40, 0.4);
+  --glass-border: rgba(255, 133, 161, 0.2);
+
+  /* Solid inputs - Dark pink tones */
+  --input-bg: #2D141C;
+  --input-border: #4A202D;
+
+  /* Text - Blush for contrast */
+  --text-primary: #FFE4EC;
+  --text-secondary: #FFB6C1;
+  --text-tertiary: #8B6B73;
+
+  /* Unified tokens */
+  --bg: #1A0A0F;
+  --surface: #2D141C;
+  --surface-2: #3A2028;
+  --text: #FFE4EC;
+  --muted: #8B6B73;
+  --border: #4A202D;
+  --accent: #FF85A1;
+  --accent-contrast: #FFFFFF;
+  --danger: #EF4444;
+  --success: #22C55E;
+  --warning: #FF85A1;
+  --error: #EF4444;
+}
+
+/* Apply background gradient to page root for all themes */
+.theme-app-light,
+.theme-app-dark,
+.theme-standard-light,
+.theme-standard-dark,
+.theme-rose-light,
+.theme-rose-dark {
+  background-image: var(--bg-gradient);
+  background-attachment: fixed;
+}

@@ -1,0 +1,168 @@
+/* ==========================
+   Modern Navigation Styling
+   ========================== */
+/* ==========================
+   Floating Glass Navigation Pill (2026 Premium Design)
+   ========================== */
+.glass-nav-pill {
+  /* Positioning: Floating and Centered */
+  position: fixed;
+  bottom: 24px;
+  left: 50%;
+  transform: translateX(-50%);
+  z-index: 1000;
+
+  /* Shape & Size */
+  display: flex;
+  align-items: center;
+  justify-content: space-around;
+  gap: 8px;
+  padding: 12px 20px;
+  border-radius: 50px;
+  /* Pill shape */
+  width: fit-content;
+  min-width: 300px;
+  max-width: 380px;
+
+  /* Glass Effect - High frost for premium look */
+  background: rgba(255, 255, 255, 0.06);
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  backdrop-filter: blur(25px) saturate(140%);
+  -webkit-backdrop-filter: blur(25px) saturate(140%);
+  box-shadow:
+    0 8px 32px rgba(0, 0, 0, 0.12),
+    inset 0 1px 0 rgba(255, 255, 255, 0.08);
+}
+
+/* Dark theme adjustments */
+.theme-app-dark .glass-nav-pill,
+.theme-standard-dark .glass-nav-pill {
+  background: rgba(0, 0, 0, 0.4);
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  box-shadow:
+    0 8px 32px rgba(0, 0, 0, 0.3),
+    inset 0 1px 0 rgba(255, 255, 255, 0.05);
+}
+
+/* Navigation items inside pill */
+.glass-nav-pill .nav-item {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  padding: 8px 12px;
+  border-radius: 16px;
+  color: rgba(255, 255, 255, 0.7);
+  transition: all 0.2s ease;
+  cursor: pointer;
+  min-width: 48px;
+}
+
+.glass-nav-pill .nav-item:hover {
+  color: rgba(255, 255, 255, 0.95);
+  background: rgba(255, 255, 255, 0.08);
+}
+
+.glass-nav-pill .nav-item.active {
+  color: #ffffff;
+  background: rgba(255, 255, 255, 0.15);
+}
+
+.glass-nav-pill .nav-item .icon {
+  width: 24px;
+  height: 24px;
+  transition: transform 0.2s ease;
+}
+
+.glass-nav-pill .nav-item.active .icon {
+  transform: scale(1.1);
+  filter: drop-shadow(0 0 6px rgba(255, 255, 255, 0.4));
+}
+
+/* Hide labels on mobile for cleaner look, show on larger screens */
+.glass-nav-pill .nav-item .nav-label {
+  display: none;
+  font-size: 10px;
+  font-weight: 500;
+  margin-top: 4px;
+  white-space: nowrap;
+}
+
+@media (min-width: 400px) {
+  .glass-nav-pill .nav-item .nav-label {
+    display: block;
+  }
+
+  .glass-nav-pill {
+    gap: 4px;
+    padding: 10px 16px;
+  }
+}
+
+/* Light theme pill adjustments */
+.theme-app-light .glass-nav-pill,
+.theme-standard-light .glass-nav-pill {
+  background: rgba(0, 0, 0, 0.5);
+  border: 1px solid rgba(255, 255, 255, 0.15);
+}
+
+.theme-app-light .glass-nav-pill .nav-item,
+.theme-standard-light .glass-nav-pill .nav-item {
+  color: rgba(255, 255, 255, 0.75);
+}
+
+.theme-app-light .glass-nav-pill .nav-item.active,
+.theme-standard-light .glass-nav-pill .nav-item.active {
+  color: #ffffff;
+  background: rgba(255, 255, 255, 0.18);
+}
+
+/* Nav pill safe area - use on scrollable containers */
+.nav-pill-safe {
+  padding-bottom: 120px;
+  /* 24px bottom + ~60px pill height + 36px margin */
+}
+
+/* For modals and popups - position above nav pill */
+.above-nav-pill {
+  margin-bottom: 100px;
+}
+/* Legacy bottom-nav styles (kept for backward compatibility) */
+.nav-item {
+  color: var(--text-tertiary, #64748b);
+}
+
+.nav-item .icon {
+  transition: transform 200ms ease, color 200ms ease, filter 200ms ease;
+}
+
+.nav-item.active .icon {
+  color: var(--accent-color);
+  transform: scale(1.1);
+  filter: drop-shadow(0 0 8px var(--accent-color));
+}
+
+/* Legacy bottom navigation text color tuning */
+.theme-app-dark .bottom-nav {
+  --nav-text-color: #FFFFFF;
+  --nav-text-inactive: #9CA3AF;
+}
+
+.bottom-nav .nav-item {
+  color: var(--nav-text-inactive, var(--text-tertiary));
+}
+
+.bottom-nav .nav-item.active {
+  color: var(--nav-text-color, var(--text-primary));
+}
+
+.theme-app-dark .bottom-nav .nav-item.active .icon,
+.theme-standard-dark .bottom-nav .nav-item.active .icon {
+  color: #ffffff !important;
+  filter: drop-shadow(0 0 8px rgba(255, 255, 255, 0.35));
+}
+
+.theme-app-dark .bottom-nav .nav-item.active,
+.theme-standard-dark .bottom-nav .nav-item.active {
+  color: #e5e7eb !important;
+}

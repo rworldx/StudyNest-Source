@@ -1,0 +1,245 @@
+/* Base styles */
+html {
+  scroll-behavior: smooth;
+}
+
+/* Global motion config for consistent feel */
+html.dark {
+  color-scheme: dark;
+}
+html:not(.dark) {
+  color-scheme: light;
+}
+
+:root {
+  color-scheme: light dark;
+  --motion-duration-fast: 150ms;
+  --motion-duration-normal: 250ms;
+  --motion-easing: cubic-bezier(0.4, 0, 0.2, 1);
+
+  /* ── Meeting Layout System ────────────────────────────────
+     Single source of truth for every dimension that affects
+     the meeting box model. All components consume these. */
+
+  /* Header */
+  --meeting-header-h: 56px;   /* h-14 mobile — breakpoint overrides below */
+
+  /* Controls pill: composed from its parts so changes propagate */
+  --meeting-ctrl-btn-size: 48px;
+  --meeting-ctrl-pad: 12px;
+  --meeting-ctrl-gap: 24px;   /* pill bottom offset from viewport */
+  --meeting-ctrl-pill-h: calc(var(--meeting-ctrl-pad) * 2 + var(--meeting-ctrl-btn-size)); /* 72px */
+  --meeting-controls-h: calc(var(--meeting-ctrl-gap) + var(--meeting-ctrl-pill-h));       /* 96px total clearance */
+
+  /* Sidebar */
+  --meeting-sidebar-w: 320px;   /* sm:w-80 */
+  --meeting-sidebar-w-lg: 384px; /* lg:w-96 */
+
+  /* Stage minimum width — prevents sidebar from crushing video grid */
+  --meeting-stage-min-w: 280px;
+
+  /* Nav & Keyboard */
+  --nav-h: 88px;
+  --kb-inset: 0px;
+  --kb-px: 0px;
+  --safe-bottom: env(safe-area-inset-bottom, 0px);
+
+  /* Deterministic content height: viewport − header − controls clearance − safe area */
+  --meeting-content-h: calc(100dvh - var(--meeting-header-h) - var(--meeting-controls-h) - var(--safe-bottom));
+}
+
+.glass-transition {
+  transition: all var(--motion-duration-normal) var(--motion-easing);
+}
+
+/* Mobile-specific styles */
+@layer utilities {
+
+  /* Safe area and Keyboard offset utilities */
+  .safe-area-pb {
+    padding-bottom: calc(var(--safe-bottom) + var(--kb-inset));
+  }
+
+  .safe-bottom-nav {
+    padding-bottom: calc(var(--safe-bottom) + var(--nav-h) + var(--kb-inset));
+  }
+
+  .safe-meeting-controls {
+    padding-bottom: calc(var(--safe-bottom) + var(--meeting-controls-h) + var(--kb-inset));
+  }
+
+  .safe-area-pt {
+    padding-top: env(safe-area-inset-top);
+  }
+
+  /* Force black divider that survives theme overrides */
+  .divider-black {
+    background-color: #000 !important;
+  }
+
+  /* Force border color utility, resilient to standard theme remaps */
+  .force-divider {
+    border-color: #6b4f3b !important;
+    /* deep brown, readable on light */
+  }
+}
+
+/* Responsive text sizing */
+@media (max-width: 640px) {
+  html {
+    font-size: 14px;
+  }
+}
+
+/* Meeting header height tracks the responsive Tailwind classes:
+   h-14 (56px) → sm:h-16 (64px) → md:h-[72px] (72px) */
+@media (min-width: 640px) {
+  :root { --meeting-header-h: 64px; }
+}
+@media (min-width: 768px) {
+  :root { --meeting-header-h: 72px; }
+}
+
+/* Touch-friendly button sizing */
+@media (max-width: 768px) {
+  button {
+    min-height: 44px;
+  }
+
+  input,
+  select,
+  textarea {
+    min-height: 44px;
+  }
+}
+/* ==========================
+   Swipe Transitions - Smooth like sidebar & AI chat
+   ========================== */
+.swipe-panel {
+  will-change: transform, opacity;
+  transition: transform 350ms cubic-bezier(0.22, 1, 0.36, 1), opacity 350ms cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+/* Enter from right (user swipes left to open) */
+.swipe-left-enter {
+  transform: translateX(100%);
+  opacity: 0;
+  transition: transform 350ms cubic-bezier(0.22, 1, 0.36, 1), opacity 350ms cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.swipe-left-enter-active {
+  transform: translateX(0);
+  opacity: 1;
+  transition: transform 350ms cubic-bezier(0.22, 1, 0.36, 1), opacity 350ms cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+/* Exit to right (user swipes right to close) */
+.swipe-right-exit {
+  transform: translateX(0);
+  opacity: 1;
+  transition: transform 350ms cubic-bezier(0.22, 1, 0.36, 1), opacity 350ms cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.swipe-right-exit-active {
+  transform: translateX(100%);
+  opacity: 0;
+  transition: transform 350ms cubic-bezier(0.22, 1, 0.36, 1), opacity 350ms cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+/* Backdrop fade */
+.backdrop-fade-enter {
+  opacity: 0;
+  transition: opacity 300ms cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.backdrop-fade-enter-active {
+  opacity: 1;
+  transition: opacity 300ms cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.backdrop-fade-exit {
+  opacity: 1;
+  transition: opacity 250ms cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.backdrop-fade-exit-active {
+  opacity: 0;
+  transition: opacity 250ms cubic-bezier(0.22, 1, 0.36, 1);
+}
+/* Definitive Select/Option Hardening for Windows Dark Mode */
+select, option {
+  color-scheme: light dark;
+}
+
+.dark select, .dark option {
+  background-color: #18181b !important; /* zinc-900 */
+  color: #ffffff !important;
+}
+
+/* Base styles for selects */
+select {
+  background-color: #ffffff;
+  color: #000000;
+}
+
+/* Fullscreen overlay utility to guarantee full coverage */
+.fullscreen-overlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  z-index: 9999;
+  width: 100vw;
+  height: 100vh;
+}
+
+/* Note detail overlay contrast only */
+.note-detail-overlay {
+  --detail-text-primary: #000000;
+  --detail-text-secondary: #4A3728;
+  --detail-text-tertiary: #4B5563;
+}
+
+.theme-app-dark .note-detail-overlay,
+.theme-standard-dark .note-detail-overlay {
+  --detail-text-primary: #FFFFFF;
+  --detail-text-secondary: #D4B896;
+  --detail-text-tertiary: #D1D5DB;
+}
+
+.theme-rose-light .note-detail-overlay {
+  --detail-text-primary: #3A2028;
+  --detail-text-secondary: #6B4A52;
+  --detail-text-tertiary: #8B6B73;
+}
+
+.note-detail-overlay .note-content,
+.note-detail-overlay .note-title,
+.note-detail-overlay .comment-text {
+  color: var(--detail-text-primary) !important;
+}
+
+.note-detail-overlay .note-meta,
+.note-detail-overlay .timestamp {
+  color: var(--detail-text-secondary) !important;
+}
+
+/* RTL Support */
+.rtl {
+  direction: rtl;
+}
+
+.rtl .space-x-reverse> :not([hidden])~ :not([hidden]) {
+  --tw-space-x-reverse: 1;
+}
+
+.rtl .flex-row-reverse {
+  flex-direction: row-reverse;
+}
+
+.rtl input,
+.rtl textarea,
+.rtl select {
+  text-align: right;
+}

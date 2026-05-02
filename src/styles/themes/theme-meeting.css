@@ -1,0 +1,61 @@
+/* Fixed Meeting Room Theme (always the same, regardless of app theme) */
+/* ✅ Meeting Special Theme (fixed - same in all app themes) */
+.meeting-fixed {
+  --meeting-bg: #0b101c;
+  /* page background */
+  --meeting-vignette: rgba(0, 0, 0, .65);
+  /* outer vignette */
+  --meeting-stage: rgba(255, 255, 255, .05);
+  --meeting-stage-border: rgba(255, 255, 255, .12);
+
+  --meeting-panel: #0f172a;
+  /* side panels (AI/Chat/Participants/Info) */
+  --meeting-panel-border: rgba(255, 255, 255, .12);
+
+  --meeting-text: rgba(255, 255, 255, .95);
+  --meeting-muted: rgba(255, 255, 255, .65);
+
+  --meeting-controlbar: rgba(15, 23, 42, .95);
+  --meeting-control-border: rgba(255, 255, 255, .12);
+
+  --meeting-pill: rgba(255, 255, 255, .1);
+  /* top right pills */
+  --meeting-pill-border: rgba(255, 255, 255, .15);
+
+  --meeting-accent: #ef4444;
+  /* mic/cam off red */
+
+  /* Logical fallbacks for components that still use older variable names */
+  --meeting-surface: var(--meeting-panel);
+  --meeting-surface-2: rgba(255, 255, 255, .08);
+  --meeting-border: var(--meeting-panel-border);
+  --meeting-danger: #ef4444;
+  --meeting-success: #10b981;
+  --meeting-warning: #f59e0b;
+}
+
+/* Meeting Safeguards: Protect inputs from global theme !important overrides */
+html body .meeting-fixed input,
+html body .meeting-fixed textarea,
+html body .meeting-fixed select {
+  background: transparent !important;
+  color: var(--meeting-text) !important;
+  border-color: transparent !important;
+  box-shadow: none !important;
+}
+
+html body .meeting-fixed input::placeholder,
+html body .meeting-fixed textarea::placeholder {
+  color: var(--meeting-muted) !important;
+}
+
+/* Individual Video Tiles - Match Screenshot Stage */
+.video-tile {
+  position: relative;
+  background: var(--meeting-stage);
+  border-radius: 24px;
+  border: 1px solid var(--meeting-stage-border);
+  overflow: hidden;
+  box-shadow: 0 8px 32px rgba(0, 0, 0, 0.4);
+  transition: all 0.3s ease;
+}

@@ -1,0 +1,881 @@
+
+> studynest-backend@1.0.0 start
+> node server.js
+
+(node:87869) [MONGOOSE] Warning: Duplicate schema index on {"roomId":1} found. This is often due to declaring an index using both "index: true" and "schema.index()". Please remove the duplicate index definition.
+(Use `node --trace-warnings ...` to show where the warning was created)
+🚀 StudyNest API server is running on port 3001
+🌍 Environment: development
+📡 Socket.IO enabled on port 3001
+📊 MongoDB Connected: ac-lc9xwif-shard-00-00.ixnyxmg.mongodb.net
+🗄️  Database: studynest_production
+📇 Production-grade database indexes created successfully
+🔴 Redis client connected
+🚀 Redis cluster connected successfully
+🔥 Starting cache warming...
+✅ Cache warming completed
+User rworldx connected (TL7uk-Anmwu9H-FPAAAB)
+14:56:54 [[34mdebug[39m]: Performance Metric
+{
+  "operation": "api_request",
+  "duration": "135.685709ms",
+  "method": "DELETE",
+  "url": "/api/notes/68e0fb2691138be7116712ca",
+  "statusCode": 200,
+  "memoryDelta": 261,
+  "userAgent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/26.0.1 Safari/605.1.15",
+  "ip": "::1",
+  "userId": "68d0869b399619dc3911201f"
+}
+14:56:54 [[32mhttp[39m]: API Request
+{
+  "method": "DELETE",
+  "url": "/api/notes/68e0fb2691138be7116712ca",
+  "statusCode": 200,
+  "responseTime": "141ms",
+  "userAgent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/26.0.1 Safari/605.1.15",
+  "ip": "::1",
+  "userId": "68d0869b399619dc3911201f",
+  "contentLength": "54",
+  "requestCount": 1
+}
+14:56:54 [[32mhttp[39m]: [0mDELETE /api/notes/68e0fb2691138be7116712ca [32m200[0m 141.664 ms - 54[0m
+{
+  "requestCount": 2
+}
+14:56:58 [[34mdebug[39m]: Performance Metric
+{
+  "operation": "api_request",
+  "duration": "128.777125ms",
+  "method": "DELETE",
+  "url": "/api/notes/68e0fa4d91138be711671188",
+  "statusCode": 200,
+  "memoryDelta": 197,
+  "userAgent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/26.0.1 Safari/605.1.15",
+  "ip": "::1",
+  "userId": "68d0869b399619dc3911201f"
+}
+14:56:58 [[32mhttp[39m]: API Request
+{
+  "method": "DELETE",
+  "url": "/api/notes/68e0fa4d91138be711671188",
+  "statusCode": 200,
+  "responseTime": "130ms",
+  "userAgent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/26.0.1 Safari/605.1.15",
+  "ip": "::1",
+  "userId": "68d0869b399619dc3911201f",
+  "contentLength": "54",
+  "requestCount": 3
+}
+14:56:58 [[32mhttp[39m]: [0mDELETE /api/notes/68e0fa4d91138be711671188 [32m200[0m 130.714 ms - 54[0m
+{
+  "requestCount": 4
+}
+14:57:02 [[34mdebug[39m]: Performance Metric
+{
+  "operation": "api_request",
+  "duration": "121.290792ms",
+  "method": "DELETE",
+  "url": "/api/notes/68e0f80e91138be711670e9c",
+  "statusCode": 200,
+  "memoryDelta": -93,
+  "userAgent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/26.0.1 Safari/605.1.15",
+  "ip": "::1",
+  "userId": "68d0869b399619dc3911201f"
+}
+14:57:02 [[32mhttp[39m]: API Request
+{
+  "method": "DELETE",
+  "url": "/api/notes/68e0f80e91138be711670e9c",
+  "statusCode": 200,
+  "responseTime": "123ms",
+  "userAgent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/26.0.1 Safari/605.1.15",
+  "ip": "::1",
+  "userId": "68d0869b399619dc3911201f",
+  "contentLength": "54",
+  "requestCount": 5
+}
+14:57:02 [[32mhttp[39m]: [0mDELETE /api/notes/68e0f80e91138be711670e9c [32m200[0m 123.739 ms - 54[0m
+{
+  "requestCount": 6
+}
+User rworldx disconnected (TL7uk-Anmwu9H-FPAAAB): transport close
+14:57:28 [[34mdebug[39m]: Performance Metric
+{
+  "operation": "api_request",
+  "duration": "408.89775ms",
+  "method": "POST",
+  "url": "/api/auth/login",
+  "statusCode": 200,
+  "memoryDelta": 1034,
+  "userAgent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/26.0.1 Safari/605.1.15",
+  "ip": "::1"
+}
+14:57:28 [[32mhttp[39m]: API Request
+{
+  "method": "POST",
+  "url": "/api/auth/login",
+  "statusCode": 200,
+  "responseTime": "410ms",
+  "userAgent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/26.0.1 Safari/605.1.15",
+  "ip": "::1",
+  "contentLength": "2560",
+  "requestCount": 7
+}
+14:57:28 [[32mhttp[39m]: [0mPOST /api/auth/login [32m200[0m 409.471 ms - -[0m
+{
+  "requestCount": 8
+}
+User rworldx connected (tAFWdJQomCV1m-7LAAAD)
+Backend GET /api/notes - Note 68e0fcd247efa6bf78bd1d62: { hasAttachments: true, attachmentsCount: 4 }
+Backend GET /api/notes - Note 68e0f82191138be711670eb3: { hasAttachments: true, attachmentsCount: 1 }
+Backend GET /api/notes - Note 68e0f0a30cf2cade61c0b8cb: { hasAttachments: true, attachmentsCount: 1 }
+Backend GET /api/notes - Note 68e032fd1db51aa24d83c650: { hasAttachments: true, attachmentsCount: 0 }
+Backend GET /api/notes - Note 68d6b347db9793ec5c6c7b34: { hasAttachments: true, attachmentsCount: 0 }
+Backend GET /api/notes - Note 68d6af35db9793ec5c6c775b: { hasAttachments: true, attachmentsCount: 0 }
+Backend GET /api/notes - Note 68d308afab4271da7233b65a: { hasAttachments: true, attachmentsCount: 0 }
+14:57:30 [[34mdebug[39m]: Performance Metric
+{
+  "operation": "api_request",
+  "duration": "230.699625ms",
+  "method": "GET",
+  "url": "/api/notes?type=public&limit=10",
+  "statusCode": 200,
+  "memoryDelta": 544,
+  "userAgent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/26.0.1 Safari/605.1.15",
+  "ip": "::1",
+  "userId": "68d0869b399619dc3911201f"
+}
+14:57:30 [[32mhttp[39m]: API Request
+{
+  "method": "GET",
+  "url": "/api/notes?type=public&limit=10",
+  "statusCode": 200,
+  "responseTime": "232ms",
+  "userAgent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/26.0.1 Safari/605.1.15",
+  "ip": "::1",
+  "userId": "68d0869b399619dc3911201f",
+  "contentLength": "14555",
+  "requestCount": 9
+}
+14:57:30 [[32mhttp[39m]: [0mGET /api/notes?type=public&limit=10 [32m200[0m 232.035 ms - -[0m
+{
+  "requestCount": 10
+}
+Backend GET /api/notes - Note 68e0fcd247efa6bf78bd1d62: { hasAttachments: true, attachmentsCount: 4 }
+Backend GET /api/notes - Note 68e0f82191138be711670eb3: { hasAttachments: true, attachmentsCount: 1 }
+Backend GET /api/notes - Note 68e0f0a30cf2cade61c0b8cb: { hasAttachments: true, attachmentsCount: 1 }
+Backend GET /api/notes - Note 68e033211db51aa24d83c684: { hasAttachments: true, attachmentsCount: 0 }
+Backend GET /api/notes - Note 68e032fd1db51aa24d83c650: { hasAttachments: true, attachmentsCount: 0 }
+Backend GET /api/notes - Note 68d6b347db9793ec5c6c7b34: { hasAttachments: true, attachmentsCount: 0 }
+Backend GET /api/notes - Note 68d6af35db9793ec5c6c775b: { hasAttachments: true, attachmentsCount: 0 }
+Backend GET /api/notes - Note 68d308afab4271da7233b65a: { hasAttachments: true, attachmentsCount: 0 }
+14:57:37 [[34mdebug[39m]: Performance Metric
+{
+  "operation": "api_request",
+  "duration": "267.628167ms",
+  "method": "GET",
+  "url": "/api/notes?type=accessible&page=1&limit=20",
+  "statusCode": 200,
+  "memoryDelta": 831,
+  "userAgent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/26.0.1 Safari/605.1.15",
+  "ip": "::1",
+  "userId": "68d0869b399619dc3911201f"
+}
+14:57:37 [[32mhttp[39m]: API Request
+{
+  "method": "GET",
+  "url": "/api/notes?type=accessible&page=1&limit=20",
+  "statusCode": 200,
+  "responseTime": "269ms",
+  "userAgent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/26.0.1 Safari/605.1.15",
+  "ip": "::1",
+  "userId": "68d0869b399619dc3911201f",
+  "contentLength": "16169",
+  "requestCount": 11
+}
+14:57:37 [[32mhttp[39m]: [0mGET /api/notes?type=accessible&page=1&limit=20 [32m200[0m 269.304 ms - -[0m
+{
+  "requestCount": 12
+}
+Uploading file: {
+  name: '20th_Century_Studios_(2020).svg',
+  mimetype: 'image/svg+xml',
+  size: 8335
+}
+Cloudinary upload options: {
+  folder: 'studynest/notes/68d0869b399619dc3911201f',
+  resource_type: 'image',
+  timeout: 120000,
+  chunk_size: 6000000,
+  transformation: [
+    { width: 1600, crop: 'limit' },
+    { quality: 'auto' },
+    { fetch_format: 'auto' }
+  ]
+}
+Cloudinary upload success: {
+  url: 'https://res.cloudinary.com/drfnnpp1q/image/upload/v1759575467/studynest/notes/68d0869b399619dc3911201f/rn2msgzbaung4avkepmw.png',
+  format: 'png',
+  resource_type: 'image'
+}
+14:57:50 [[33mwarn[39m]: Slow Operation Detected
+{
+  "operation": "api_request",
+  "duration": "6161.726333ms",
+  "method": "POST",
+  "url": "/api/notes/upload-attachment",
+  "statusCode": 200,
+  "memoryDelta": -321,
+  "userAgent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/26.0.1 Safari/605.1.15",
+  "ip": "::1",
+  "userId": "68d0869b399619dc3911201f"
+}
+14:57:50 [[32mhttp[39m]: API Request
+{
+  "method": "POST",
+  "url": "/api/notes/upload-attachment",
+  "statusCode": 200,
+  "responseTime": "6162ms",
+  "userAgent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/26.0.1 Safari/605.1.15",
+  "ip": "::1",
+  "userId": "68d0869b399619dc3911201f",
+  "contentLength": "235",
+  "requestCount": 13
+}
+14:57:50 [[32mhttp[39m]: [0mPOST /api/notes/upload-attachment [32m200[0m 6162.178 ms - 235[0m
+{
+  "requestCount": 14
+}
+Uploading file: { name: '980803.jpeg', mimetype: 'image/jpeg', size: 192013 }
+Cloudinary upload options: {
+  folder: 'studynest/notes/68d0869b399619dc3911201f',
+  resource_type: 'image',
+  timeout: 120000,
+  chunk_size: 6000000,
+  transformation: [
+    { width: 1600, crop: 'limit' },
+    { quality: 'auto' },
+    { fetch_format: 'auto' }
+  ]
+}
+Cloudinary upload success: {
+  url: 'https://res.cloudinary.com/drfnnpp1q/image/upload/v1759575490/studynest/notes/68d0869b399619dc3911201f/dq8adbjbatknlihlmgx5.jpg',
+  format: 'jpg',
+  resource_type: 'image'
+}
+14:58:10 [[33mwarn[39m]: Slow Operation Detected
+{
+  "operation": "api_request",
+  "duration": "4680.890166ms",
+  "method": "POST",
+  "url": "/api/notes/upload-attachment",
+  "statusCode": 200,
+  "memoryDelta": -2772,
+  "userAgent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/26.0.1 Safari/605.1.15",
+  "ip": "::1",
+  "userId": "68d0869b399619dc3911201f"
+}
+14:58:10 [[32mhttp[39m]: API Request
+{
+  "method": "POST",
+  "url": "/api/notes/upload-attachment",
+  "statusCode": 200,
+  "responseTime": "4682ms",
+  "userAgent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/26.0.1 Safari/605.1.15",
+  "ip": "::1",
+  "userId": "68d0869b399619dc3911201f",
+  "contentLength": "217",
+  "requestCount": 15
+}
+14:58:10 [[32mhttp[39m]: [0mPOST /api/notes/upload-attachment [32m200[0m 4681.602 ms - 217[0m
+{
+  "requestCount": 16
+}
+Uploading file: {
+  name: 'iStock-671750580-e1576658590942.jpeg',
+  mimetype: 'image/jpeg',
+  size: 474655
+}
+Cloudinary upload options: {
+  folder: 'studynest/notes/68d0869b399619dc3911201f',
+  resource_type: 'image',
+  timeout: 120000,
+  chunk_size: 6000000,
+  transformation: [
+    { width: 1600, crop: 'limit' },
+    { quality: 'auto' },
+    { fetch_format: 'auto' }
+  ]
+}
+Cloudinary upload success: {
+  url: 'https://res.cloudinary.com/drfnnpp1q/image/upload/v1759575496/studynest/notes/68d0869b399619dc3911201f/xnew10mm1beasu5zfdo3.jpg',
+  format: 'jpg',
+  resource_type: 'image'
+}
+14:58:16 [[33mwarn[39m]: Slow Operation Detected
+{
+  "operation": "api_request",
+  "duration": "2180.151459ms",
+  "method": "POST",
+  "url": "/api/notes/upload-attachment",
+  "statusCode": 200,
+  "memoryDelta": -274,
+  "userAgent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/26.0.1 Safari/605.1.15",
+  "ip": "::1",
+  "userId": "68d0869b399619dc3911201f"
+}
+14:58:16 [[32mhttp[39m]: API Request
+{
+  "method": "POST",
+  "url": "/api/notes/upload-attachment",
+  "statusCode": 200,
+  "responseTime": "2181ms",
+  "userAgent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/26.0.1 Safari/605.1.15",
+  "ip": "::1",
+  "userId": "68d0869b399619dc3911201f",
+  "contentLength": "242",
+  "requestCount": 17
+}
+14:58:16 [[32mhttp[39m]: [0mPOST /api/notes/upload-attachment [32m200[0m 2181.175 ms - 242[0m
+{
+  "requestCount": 18
+}
+Uploading file: {
+  name: '1143164-3840x2160-desktop-4k-robot-background-image.jpeg',
+  mimetype: 'image/jpeg',
+  size: 862629
+}
+Cloudinary upload options: {
+  folder: 'studynest/notes/68d0869b399619dc3911201f',
+  resource_type: 'image',
+  timeout: 120000,
+  chunk_size: 6000000,
+  transformation: [
+    { width: 1600, crop: 'limit' },
+    { quality: 'auto' },
+    { fetch_format: 'auto' }
+  ]
+}
+Cloudinary upload success: {
+  url: 'https://res.cloudinary.com/drfnnpp1q/image/upload/v1759575512/studynest/notes/68d0869b399619dc3911201f/ls05ogsgj6wz4f3wt45r.jpg',
+  format: 'jpg',
+  resource_type: 'image'
+}
+14:58:33 [[33mwarn[39m]: Slow Operation Detected
+{
+  "operation": "api_request",
+  "duration": "11199.04025ms",
+  "method": "POST",
+  "url": "/api/notes/upload-attachment",
+  "statusCode": 200,
+  "memoryDelta": 269,
+  "userAgent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/26.0.1 Safari/605.1.15",
+  "ip": "::1",
+  "userId": "68d0869b399619dc3911201f"
+}
+14:58:33 [[32mhttp[39m]: API Request
+{
+  "method": "POST",
+  "url": "/api/notes/upload-attachment",
+  "statusCode": 200,
+  "responseTime": "11200ms",
+  "userAgent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/26.0.1 Safari/605.1.15",
+  "ip": "::1",
+  "userId": "68d0869b399619dc3911201f",
+  "contentLength": "262",
+  "requestCount": 19
+}
+14:58:33 [[32mhttp[39m]: [0mPOST /api/notes/upload-attachment [32m200[0m 11198.673 ms - 262[0m
+{
+  "requestCount": 20
+}
+14:58:37 [[34mdebug[39m]: Performance Metric
+{
+  "operation": "api_request",
+  "duration": "210.723458ms",
+  "method": "POST",
+  "url": "/api/notes",
+  "statusCode": 201,
+  "memoryDelta": 827,
+  "userAgent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/26.0.1 Safari/605.1.15",
+  "ip": "::1",
+  "userId": "68d0869b399619dc3911201f"
+}
+14:58:37 [[32mhttp[39m]: API Request
+{
+  "method": "POST",
+  "url": "/api/notes",
+  "statusCode": 201,
+  "responseTime": "211ms",
+  "userAgent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/26.0.1 Safari/605.1.15",
+  "ip": "::1",
+  "userId": "68d0869b399619dc3911201f",
+  "contentLength": "2006",
+  "requestCount": 21
+}
+14:58:37 [[32mhttp[39m]: [0mPOST /api/notes [32m201[0m 211.382 ms - -[0m
+{
+  "requestCount": 22
+}
+14:59:18 [[34mdebug[39m]: Performance Metric
+{
+  "operation": "api_request",
+  "duration": "306.559792ms",
+  "method": "POST",
+  "url": "/api/users/streak/tick",
+  "statusCode": 200,
+  "memoryDelta": -3,
+  "userAgent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/26.0.1 Safari/605.1.15",
+  "ip": "::1",
+  "userId": "68d0869b399619dc3911201f"
+}
+14:59:18 [[32mhttp[39m]: API Request
+{
+  "method": "POST",
+  "url": "/api/users/streak/tick",
+  "statusCode": 200,
+  "responseTime": "307ms",
+  "userAgent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/26.0.1 Safari/605.1.15",
+  "ip": "::1",
+  "userId": "68d0869b399619dc3911201f",
+  "contentLength": "158",
+  "requestCount": 23
+}
+14:59:18 [[32mhttp[39m]: [0mPOST /api/users/streak/tick [32m200[0m 307.028 ms - 158[0m
+{
+  "requestCount": 24
+}
+User rworldx disconnected (tAFWdJQomCV1m-7LAAAD): ping timeout
+User rworldx connected (sx81_JXMgl81uYA5AAAF)
+15:01:56 [[34mdebug[39m]: Performance Metric
+{
+  "operation": "api_request",
+  "duration": "330.554667ms",
+  "method": "POST",
+  "url": "/api/users/streak/tick",
+  "statusCode": 200,
+  "memoryDelta": -226,
+  "userAgent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/26.0.1 Safari/605.1.15",
+  "ip": "::1",
+  "userId": "68d0869b399619dc3911201f"
+}
+15:01:56 [[32mhttp[39m]: API Request
+{
+  "method": "POST",
+  "url": "/api/users/streak/tick",
+  "statusCode": 200,
+  "responseTime": "332ms",
+  "userAgent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/26.0.1 Safari/605.1.15",
+  "ip": "::1",
+  "userId": "68d0869b399619dc3911201f",
+  "contentLength": "158",
+  "requestCount": 25
+}
+15:01:56 [[32mhttp[39m]: [0mPOST /api/users/streak/tick [32m200[0m 330.877 ms - 158[0m
+{
+  "requestCount": 26
+}
+User rworldx disconnected (sx81_JXMgl81uYA5AAAF): transport close
+15:02:15 [[34mdebug[39m]: Performance Metric
+{
+  "operation": "api_request",
+  "duration": "383.581291ms",
+  "method": "POST",
+  "url": "/api/auth/login",
+  "statusCode": 200,
+  "memoryDelta": 611,
+  "userAgent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/26.0.1 Safari/605.1.15",
+  "ip": "::1"
+}
+15:02:15 [[32mhttp[39m]: API Request
+{
+  "method": "POST",
+  "url": "/api/auth/login",
+  "statusCode": 200,
+  "responseTime": "384ms",
+  "userAgent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/26.0.1 Safari/605.1.15",
+  "ip": "::1",
+  "contentLength": "2560",
+  "requestCount": 27
+}
+15:02:15 [[32mhttp[39m]: [0mPOST /api/auth/login [32m200[0m 384.077 ms - -[0m
+{
+  "requestCount": 28
+}
+User rworldx connected (V_wL-yZu5jX6MlDMAAAH)
+Backend GET /api/notes - Note 68e0fddde2b4c82307bd1877: { hasAttachments: true, attachmentsCount: 4 }
+Backend GET /api/notes - Note 68e0fcd247efa6bf78bd1d62: { hasAttachments: true, attachmentsCount: 4 }
+Backend GET /api/notes - Note 68e0f82191138be711670eb3: { hasAttachments: true, attachmentsCount: 1 }
+Backend GET /api/notes - Note 68e0f0a30cf2cade61c0b8cb: { hasAttachments: true, attachmentsCount: 1 }
+Backend GET /api/notes - Note 68e032fd1db51aa24d83c650: { hasAttachments: true, attachmentsCount: 0 }
+Backend GET /api/notes - Note 68d6b347db9793ec5c6c7b34: { hasAttachments: true, attachmentsCount: 0 }
+Backend GET /api/notes - Note 68d6af35db9793ec5c6c775b: { hasAttachments: true, attachmentsCount: 0 }
+Backend GET /api/notes - Note 68d308afab4271da7233b65a: { hasAttachments: true, attachmentsCount: 0 }
+15:02:17 [[34mdebug[39m]: Performance Metric
+{
+  "operation": "api_request",
+  "duration": "224.284958ms",
+  "method": "GET",
+  "url": "/api/notes?type=public&limit=10",
+  "statusCode": 200,
+  "memoryDelta": 787,
+  "userAgent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/26.0.1 Safari/605.1.15",
+  "ip": "::1",
+  "userId": "68d0869b399619dc3911201f"
+}
+15:02:17 [[32mhttp[39m]: API Request
+{
+  "method": "GET",
+  "url": "/api/notes?type=public&limit=10",
+  "statusCode": 200,
+  "responseTime": "225ms",
+  "userAgent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/26.0.1 Safari/605.1.15",
+  "ip": "::1",
+  "userId": "68d0869b399619dc3911201f",
+  "contentLength": "18135",
+  "requestCount": 29
+}
+15:02:17 [[32mhttp[39m]: [0mGET /api/notes?type=public&limit=10 [32m200[0m 224.551 ms - -[0m
+{
+  "requestCount": 30
+}
+Backend GET /api/notes - Note 68e0fddde2b4c82307bd1877: { hasAttachments: true, attachmentsCount: 4 }
+Backend GET /api/notes - Note 68e0fcd247efa6bf78bd1d62: { hasAttachments: true, attachmentsCount: 4 }
+Backend GET /api/notes - Note 68e0f82191138be711670eb3: { hasAttachments: true, attachmentsCount: 1 }
+Backend GET /api/notes - Note 68e0f0a30cf2cade61c0b8cb: { hasAttachments: true, attachmentsCount: 1 }
+Backend GET /api/notes - Note 68e033211db51aa24d83c684: { hasAttachments: true, attachmentsCount: 0 }
+Backend GET /api/notes - Note 68e032fd1db51aa24d83c650: { hasAttachments: true, attachmentsCount: 0 }
+Backend GET /api/notes - Note 68d6b347db9793ec5c6c7b34: { hasAttachments: true, attachmentsCount: 0 }
+Backend GET /api/notes - Note 68d6af35db9793ec5c6c775b: { hasAttachments: true, attachmentsCount: 0 }
+Backend GET /api/notes - Note 68d308afab4271da7233b65a: { hasAttachments: true, attachmentsCount: 0 }
+15:02:29 [[34mdebug[39m]: Performance Metric
+{
+  "operation": "api_request",
+  "duration": "521.007958ms",
+  "method": "GET",
+  "url": "/api/notes?type=accessible&page=1&limit=20",
+  "statusCode": 200,
+  "memoryDelta": -664,
+  "userAgent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/26.0.1 Safari/605.1.15",
+  "ip": "::1",
+  "userId": "68d0869b399619dc3911201f"
+}
+15:02:29 [[32mhttp[39m]: API Request
+{
+  "method": "GET",
+  "url": "/api/notes?type=accessible&page=1&limit=20",
+  "statusCode": 200,
+  "responseTime": "523ms",
+  "userAgent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/26.0.1 Safari/605.1.15",
+  "ip": "::1",
+  "userId": "68d0869b399619dc3911201f",
+  "contentLength": "19749",
+  "requestCount": 31
+}
+15:02:29 [[32mhttp[39m]: [0mGET /api/notes?type=accessible&page=1&limit=20 [32m200[0m 522.199 ms - -[0m
+{
+  "requestCount": 32
+}
+Uploading file: {
+  name: 'cmglee-cambridge-science-festival-2015-da-vinci.jpeg',
+  mimetype: 'image/jpeg',
+  size: 524017
+}
+Cloudinary upload options: {
+  folder: 'studynest/notes/68d0869b399619dc3911201f',
+  resource_type: 'image',
+  timeout: 120000,
+  chunk_size: 6000000,
+  transformation: [
+    { width: 1600, crop: 'limit' },
+    { quality: 'auto' },
+    { fetch_format: 'auto' }
+  ]
+}
+Cloudinary upload success: {
+  url: 'https://res.cloudinary.com/drfnnpp1q/image/upload/v1759575760/studynest/notes/68d0869b399619dc3911201f/t1lqvnl2oteb8fmeji6l.jpg',
+  format: 'jpg',
+  resource_type: 'image'
+}
+15:02:41 [[33mwarn[39m]: Slow Operation Detected
+{
+  "operation": "api_request",
+  "duration": "4043.81975ms",
+  "method": "POST",
+  "url": "/api/notes/upload-attachment",
+  "statusCode": 200,
+  "memoryDelta": 551,
+  "userAgent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/26.0.1 Safari/605.1.15",
+  "ip": "::1",
+  "userId": "68d0869b399619dc3911201f"
+}
+15:02:41 [[32mhttp[39m]: API Request
+{
+  "method": "POST",
+  "url": "/api/notes/upload-attachment",
+  "statusCode": 200,
+  "responseTime": "4044ms",
+  "userAgent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/26.0.1 Safari/605.1.15",
+  "ip": "::1",
+  "userId": "68d0869b399619dc3911201f",
+  "contentLength": "258",
+  "requestCount": 33
+}
+15:02:41 [[32mhttp[39m]: [0mPOST /api/notes/upload-attachment [32m200[0m 4044.572 ms - 258[0m
+{
+  "requestCount": 34
+}
+Uploading file: {
+  name: 'iStock-671750580-e1576658590942.jpeg',
+  mimetype: 'image/jpeg',
+  size: 474655
+}
+Cloudinary upload options: {
+  folder: 'studynest/notes/68d0869b399619dc3911201f',
+  resource_type: 'image',
+  timeout: 120000,
+  chunk_size: 6000000,
+  transformation: [
+    { width: 1600, crop: 'limit' },
+    { quality: 'auto' },
+    { fetch_format: 'auto' }
+  ]
+}
+Cloudinary upload success: {
+  url: 'https://res.cloudinary.com/drfnnpp1q/image/upload/v1759575763/studynest/notes/68d0869b399619dc3911201f/ndkxc22fh4b1brxf7mdb.jpg',
+  format: 'jpg',
+  resource_type: 'image'
+}
+15:02:44 [[33mwarn[39m]: Slow Operation Detected
+{
+  "operation": "api_request",
+  "duration": "1342.758167ms",
+  "method": "POST",
+  "url": "/api/notes/upload-attachment",
+  "statusCode": 200,
+  "memoryDelta": 51,
+  "userAgent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/26.0.1 Safari/605.1.15",
+  "ip": "::1",
+  "userId": "68d0869b399619dc3911201f"
+}
+15:02:44 [[32mhttp[39m]: API Request
+{
+  "method": "POST",
+  "url": "/api/notes/upload-attachment",
+  "statusCode": 200,
+  "responseTime": "1343ms",
+  "userAgent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/26.0.1 Safari/605.1.15",
+  "ip": "::1",
+  "userId": "68d0869b399619dc3911201f",
+  "contentLength": "242",
+  "requestCount": 35
+}
+15:02:44 [[32mhttp[39m]: [0mPOST /api/notes/upload-attachment [32m200[0m 1343.350 ms - 242[0m
+{
+  "requestCount": 36
+}
+Uploading file: {
+  name: 'MV5BMGQ1OWNlY2QtMGY1NC00ZDkxLWJhZTktMzg5Mzk5YWY1YzA1XkEyXkFqcGdeQXVyMTU5OTc2NTk@._V1_FMjpg_UX1000_.jpg',
+  mimetype: 'image/jpeg',
+  size: 436487
+}
+Cloudinary upload options: {
+  folder: 'studynest/notes/68d0869b399619dc3911201f',
+  resource_type: 'image',
+  timeout: 120000,
+  chunk_size: 6000000,
+  transformation: [
+    { width: 1600, crop: 'limit' },
+    { quality: 'auto' },
+    { fetch_format: 'auto' }
+  ]
+}
+Uploading file: {
+  name: 'MV5BZmJkYTViNDUtZTBkYi00ZjFhLTlhZTctMzBkM2U4YmU0MzJhXkEyXkFqcGdeQXVyMTM1NjM2ODg1._V1_FMjpg_UX1000_.jpg',
+  mimetype: 'image/jpeg',
+  size: 201956
+}
+Cloudinary upload options: {
+  folder: 'studynest/notes/68d0869b399619dc3911201f',
+  resource_type: 'image',
+  timeout: 120000,
+  chunk_size: 6000000,
+  transformation: [
+    { width: 1600, crop: 'limit' },
+    { quality: 'auto' },
+    { fetch_format: 'auto' }
+  ]
+}
+Cloudinary upload success: {
+  url: 'https://res.cloudinary.com/drfnnpp1q/image/upload/v1759575778/studynest/notes/68d0869b399619dc3911201f/oas8ydessb5ym0moie2h.jpg',
+  format: 'jpg',
+  resource_type: 'image'
+}
+15:02:58 [[33mwarn[39m]: Slow Operation Detected
+{
+  "operation": "api_request",
+  "duration": "7745.162084ms",
+  "method": "POST",
+  "url": "/api/notes/upload-attachment",
+  "statusCode": 200,
+  "memoryDelta": -3579,
+  "userAgent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/26.0.1 Safari/605.1.15",
+  "ip": "::1",
+  "userId": "68d0869b399619dc3911201f"
+}
+15:02:58 [[32mhttp[39m]: API Request
+{
+  "method": "POST",
+  "url": "/api/notes/upload-attachment",
+  "statusCode": 200,
+  "responseTime": "7746ms",
+  "userAgent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/26.0.1 Safari/605.1.15",
+  "ip": "::1",
+  "userId": "68d0869b399619dc3911201f",
+  "contentLength": "308",
+  "requestCount": 37
+}
+15:02:58 [[32mhttp[39m]: [0mPOST /api/notes/upload-attachment [32m200[0m 7746.679 ms - 308[0m
+{
+  "requestCount": 38
+}
+Cloudinary upload success: {
+  url: 'https://res.cloudinary.com/drfnnpp1q/image/upload/v1759575781/studynest/notes/68d0869b399619dc3911201f/ckuvbjuqwxsvnwb9ibkl.jpg',
+  format: 'jpg',
+  resource_type: 'image'
+}
+15:03:02 [[33mwarn[39m]: Slow Operation Detected
+{
+  "operation": "api_request",
+  "duration": "5277.213875ms",
+  "method": "POST",
+  "url": "/api/notes/upload-attachment",
+  "statusCode": 200,
+  "memoryDelta": 39,
+  "userAgent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/26.0.1 Safari/605.1.15",
+  "ip": "::1",
+  "userId": "68d0869b399619dc3911201f"
+}
+15:03:02 [[32mhttp[39m]: API Request
+{
+  "method": "POST",
+  "url": "/api/notes/upload-attachment",
+  "statusCode": 200,
+  "responseTime": "5278ms",
+  "userAgent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/26.0.1 Safari/605.1.15",
+  "ip": "::1",
+  "userId": "68d0869b399619dc3911201f",
+  "contentLength": "308",
+  "requestCount": 39
+}
+15:03:02 [[32mhttp[39m]: [0mPOST /api/notes/upload-attachment [32m200[0m 5277.596 ms - 308[0m
+{
+  "requestCount": 40
+}
+Uploading file: {
+  name: 'MV5BMGQ1OWNlY2QtMGY1NC00ZDkxLWJhZTktMzg5Mzk5YWY1YzA1XkEyXkFqcGdeQXVyMTU5OTc2NTk@._V1_FMjpg_UX1000_.jpg',
+  mimetype: 'image/jpeg',
+  size: 436487
+}
+Cloudinary upload options: {
+  folder: 'studynest/notes/68d0869b399619dc3911201f',
+  resource_type: 'image',
+  timeout: 120000,
+  chunk_size: 6000000,
+  transformation: [
+    { width: 1600, crop: 'limit' },
+    { quality: 'auto' },
+    { fetch_format: 'auto' }
+  ]
+}
+Cloudinary upload success: {
+  url: 'https://res.cloudinary.com/drfnnpp1q/image/upload/v1759575798/studynest/notes/68d0869b399619dc3911201f/uibisulugls5gg1rlaa4.jpg',
+  format: 'jpg',
+  resource_type: 'image'
+}
+15:03:18 [[33mwarn[39m]: Slow Operation Detected
+{
+  "operation": "api_request",
+  "duration": "6879.379416ms",
+  "method": "POST",
+  "url": "/api/notes/upload-attachment",
+  "statusCode": 200,
+  "memoryDelta": 768,
+  "userAgent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/26.0.1 Safari/605.1.15",
+  "ip": "::1",
+  "userId": "68d0869b399619dc3911201f"
+}
+15:03:18 [[32mhttp[39m]: API Request
+{
+  "method": "POST",
+  "url": "/api/notes/upload-attachment",
+  "statusCode": 200,
+  "responseTime": "6880ms",
+  "userAgent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/26.0.1 Safari/605.1.15",
+  "ip": "::1",
+  "userId": "68d0869b399619dc3911201f",
+  "contentLength": "308",
+  "requestCount": 41
+}
+15:03:18 [[32mhttp[39m]: [0mPOST /api/notes/upload-attachment [32m200[0m 6880.279 ms - 308[0m
+{
+  "requestCount": 42
+}
+15:03:22 [[34mdebug[39m]: Performance Metric
+{
+  "operation": "api_request",
+  "duration": "215.794041ms",
+  "method": "POST",
+  "url": "/api/notes",
+  "statusCode": 201,
+  "memoryDelta": 498,
+  "userAgent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/26.0.1 Safari/605.1.15",
+  "ip": "::1",
+  "userId": "68d0869b399619dc3911201f"
+}
+15:03:22 [[32mhttp[39m]: API Request
+{
+  "method": "POST",
+  "url": "/api/notes",
+  "statusCode": 201,
+  "responseTime": "217ms",
+  "userAgent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/26.0.1 Safari/605.1.15",
+  "ip": "::1",
+  "userId": "68d0869b399619dc3911201f",
+  "contentLength": "2006",
+  "requestCount": 43
+}
+15:03:22 [[32mhttp[39m]: [0mPOST /api/notes [32m201[0m 216.661 ms - -[0m
+{
+  "requestCount": 44
+}
+15:03:40 [[34mdebug[39m]: Performance Metric
+{
+  "operation": "api_request",
+  "duration": "207.989042ms",
+  "method": "POST",
+  "url": "/api/users/streak/tick",
+  "statusCode": 200,
+  "memoryDelta": -217,
+  "userAgent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/26.0.1 Safari/605.1.15",
+  "ip": "::1",
+  "userId": "68d0869b399619dc3911201f"
+}
+15:03:40 [[32mhttp[39m]: API Request
+{
+  "method": "POST",
+  "url": "/api/users/streak/tick",
+  "statusCode": 200,
+  "responseTime": "209ms",
+  "userAgent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/26.0.1 Safari/605.1.15",
+  "ip": "::1",
+  "userId": "68d0869b399619dc3911201f",
+  "contentLength": "158",
+  "requestCount": 45
+}
+15:03:40 [[32mhttp[39m]: [0mPOST /api/users/streak/tick [32m200[0m 208.658 ms - 158[0m
+{
+  "requestCount": 46
+}
+User rworldx disconnected (V_wL-yZu5jX6MlDMAAAH): ping timeout

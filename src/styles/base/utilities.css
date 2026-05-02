@@ -1,0 +1,112 @@
+/* Performance optimization classes */
+.gpu-accelerated {
+  transform: translateZ(0);
+  will-change: transform, opacity;
+}
+
+.no-select {
+  -webkit-user-select: none;
+  -moz-user-select: none;
+  -ms-user-select: none;
+  user-select: none;
+}
+
+/* Virtual scrolling optimization */
+.virtual-list {
+  contain: layout style paint;
+  overflow: hidden;
+}
+
+.virtual-list-item {
+  contain: layout style paint;
+  transform: translateZ(0);
+}
+/* Premium shadow effects */
+.luxury-shadow {
+  box-shadow:
+    0 4px 16px rgba(0, 0, 0, 0.1),
+    0 8px 32px rgba(0, 0, 0, 0.08),
+    0 16px 64px rgba(0, 0, 0, 0.04);
+}
+
+.luxury-shadow-hover:hover {
+  box-shadow:
+    0 8px 32px rgba(0, 0, 0, 0.15),
+    0 16px 64px rgba(0, 0, 0, 0.1),
+    0 32px 128px rgba(0, 0, 0, 0.06);
+}
+/* Meeting duration counter */
+.duration-counter {
+  font-variant-numeric: tabular-nums;
+  font-feature-settings: "tnum";
+}
+
+/* Focus accessibility */
+.control-button:focus,
+.participant-card:focus {
+  outline: 2px solid #3b82f6;
+  outline-offset: 2px;
+}
+
+/* Print styles */
+@media print {
+  .meeting-room {
+    display: none;
+  }
+}
+/* Google Sign-In Button - iOS Glass Styling */
+.ios-glass-google-btn {
+  width: 100% !important;
+  min-width: 100% !important;
+}
+
+.ios-glass-google-btn>div,
+.ios-glass-google-btn>iframe {
+  width: 100% !important;
+  min-width: 100% !important;
+  max-width: 100% !important;
+}
+
+.ios-glass-google-btn iframe {
+  display: block !important;
+}
+
+/* Google Sign-In Button — dark-mode white-box fix
+   The GSI iframe mounts inside nested divs that default to white.
+   Force transparency on every wrapper layer so no white rectangle leaks. */
+.dark [data-type="standard"],
+.dark .g_id_signin,
+.dark .g_id_signin > div,
+.dark .g_id_signin > div > div {
+  background: transparent !important;
+  box-shadow: none !important;
+  border: none !important;
+}
+
+/* Force transparency and light color-scheme on the Google Identity iframe itself */
+iframe[src^="https://accounts.google.com/gsi/"] {
+  background: transparent !important;
+  color-scheme: light !important;
+  border: none !important;
+}
+
+/* Target the mount container across all themes for prediction consistency */
+.dark div[style*="minHeight"] {
+  background: transparent !important;
+}
+
+.dark div[style*="minHeight"] > div {
+  background: transparent !important;
+  border-radius: 20px;
+  overflow: hidden;
+}
+
+/* Hide scrollbar but keep scroll functionality */
+.scrollbar-hide {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
+
+.scrollbar-hide::-webkit-scrollbar {
+  display: none;
+}

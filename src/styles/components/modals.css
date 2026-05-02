@@ -1,0 +1,152 @@
+/* ==========================
+   Glass Modal (2026 Premium Floating Style)
+   High frost for depth separation
+   ========================== */
+.glass-modal-modern {
+  background: rgba(255, 255, 255, 0.85);
+  backdrop-filter: blur(40px) saturate(150%);
+  -webkit-backdrop-filter: blur(40px) saturate(150%);
+  border: 1px solid rgba(255, 255, 255, 0.2);
+  border-radius: 24px;
+  box-shadow:
+    0 16px 64px rgba(0, 0, 0, 0.15),
+    inset 0 1px 0 rgba(255, 255, 255, 0.3);
+  overflow: hidden;
+}
+
+/* Dark theme modal */
+.theme-app-dark .glass-modal-modern,
+.theme-standard-dark .glass-modal-modern {
+  background: rgba(20, 20, 20, 0.9);
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  box-shadow:
+    0 16px 64px rgba(0, 0, 0, 0.4),
+    inset 0 1px 0 rgba(255, 255, 255, 0.05);
+}
+
+/* Glass header inside modal */
+.glass-header-sticky {
+  position: sticky;
+  top: 0;
+  z-index: 10;
+  background: rgba(255, 255, 255, 0.7);
+  border-bottom: 1px solid rgba(0, 0, 0, 0.06);
+  backdrop-filter: blur(20px);
+  -webkit-backdrop-filter: blur(20px);
+}
+
+.theme-app-dark .glass-header-sticky,
+.theme-standard-dark .glass-header-sticky {
+  background: rgba(0, 0, 0, 0.5);
+  border-bottom: 1px solid rgba(255, 255, 255, 0.06);
+}
+
+.glass-content-scrollable {
+  max-height: 70vh;
+  overflow-y: auto;
+}
+
+/* ==========================
+   Create Group Modal - Modern Glass Design
+   ========================== */
+
+.create-group-modal-glass {
+  position: relative;
+  width: 100%;
+  max-width: 480px;
+}
+
+/* Avatar upload ring animation */
+.create-group-modal-glass .avatar-ring {
+  animation: avatarRingPulse 3s ease-in-out infinite;
+}
+
+@keyframes avatarRingPulse {
+
+  0%,
+  100% {
+    opacity: 0.3;
+    transform: scale(1);
+  }
+
+  50% {
+    opacity: 0.5;
+    transform: scale(1.05);
+  }
+}
+
+/* Rose theme adjustments for create group modal */
+.rose .create-group-modal-glass {
+  --group-modal-bg: rgba(255, 240, 245, 0.95);
+  --group-modal-border: rgba(255, 182, 193, 0.3);
+}
+
+.rose .create-group-modal-glass>div:last-child {
+  background: var(--group-modal-bg);
+  border-color: var(--group-modal-border);
+}
+
+/* Member chip hover effect */
+.create-group-modal-glass .member-chip {
+  transition: all 0.2s ease;
+}
+
+.create-group-modal-glass .member-chip:hover {
+  transform: scale(1.02);
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+}
+
+/* ==========================
+   Archived Chats Tab Styles
+   ========================== */
+
+/* Tab buttons animation */
+.messages-tab-btn {
+  position: relative;
+  overflow: hidden;
+}
+
+.messages-tab-btn::after {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(90deg,
+      transparent,
+      rgba(255, 255, 255, 0.1),
+      transparent);
+  transform: translateX(-100%);
+  transition: transform 0.5s ease;
+}
+
+.messages-tab-btn:hover::after {
+  transform: translateX(100%);
+}
+
+/* Archived chat item unarchive button */
+.archived-chat-unarchive {
+  opacity: 0;
+  transform: translateX(10px);
+  transition: all 0.2s ease;
+}
+
+.archived-chat-item:hover .archived-chat-unarchive {
+  opacity: 1;
+  transform: translateX(0);
+}
+
+/* Empty archived state icon */
+.archived-empty-icon {
+  animation: archiveIconFloat 3s ease-in-out infinite;
+}
+
+@keyframes archiveIconFloat {
+
+  0%,
+  100% {
+    transform: translateY(0);
+  }
+
+  50% {
+    transform: translateY(-5px);
+  }
+}

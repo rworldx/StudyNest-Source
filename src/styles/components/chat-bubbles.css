@@ -1,0 +1,233 @@
+/* ==========================
+   WhatsApp-Style Message Bubbles (2026 Redesign)
+   - Solid colors for readability
+   - No backdrop-filter for performance
+   - 0.5px stroke for crisp edges
+   ========================== */
+
+/* Base bubble styles */
+.message-bubble {
+  display: flex;
+  flex-direction: column;
+  width: fit-content;
+  max-width: 100%;
+  display: flex;
+  flex-direction: column;
+  position: relative;
+  padding: 6px 7px 4px 9px;
+  margin: 2px 0;
+  border-radius: 8px;
+  font-size: 14.2px;
+  line-height: 1.45;
+  min-width: 65px;
+  max-width: min(85%, 480px);
+  /* Production-grade constraint */
+  word-wrap: break-word;
+  word-break: break-word;
+  white-space: pre-wrap;
+}
+
+@media (min-width: 640px) {
+  .message-bubble {
+    max-width: min(75%, 520px);
+  }
+}
+
+/* Sent messages - WhatsApp green */
+.message-bubble.sent {
+  background: #d9fdd3;
+  border-radius: 8px 8px 0 8px;
+  margin-left: auto;
+  border: 0.5px solid rgba(0, 0, 0, 0.08);
+  box-shadow: 0 1px 1px rgba(0, 0, 0, 0.06);
+  color: #111b21;
+}
+
+/* Dark mode sent */
+.dark .message-bubble.sent,
+.theme-app-dark .message-bubble.sent,
+.theme-standard-dark .message-bubble.sent {
+  background: #005c4b;
+  border: 0.5px solid rgba(255, 255, 255, 0.08);
+  color: #e9edef;
+}
+
+/* Received messages - White/Light */
+.message-bubble.received {
+  background: #ffffff;
+  border-radius: 8px 8px 8px 0;
+  margin-right: auto;
+  border: 0.5px solid rgba(0, 0, 0, 0.08);
+  box-shadow: 0 1px 1px rgba(0, 0, 0, 0.06);
+  color: #111b21;
+}
+
+/* Dark mode received */
+.dark .message-bubble.received,
+.theme-app-dark .message-bubble.received,
+.theme-standard-dark .message-bubble.received {
+  background: #1f2c33;
+  border: 0.5px solid rgba(255, 255, 255, 0.06);
+  color: #e9edef;
+}
+
+/* AI Assistant specific bubbles - keep distinct */
+.ai-assistant .message-bubble.sent {
+  background: #fff3cd;
+  border: 0.5px solid rgba(217, 119, 6, 0.2);
+  color: #1a1a1a;
+}
+
+.dark .ai-assistant .message-bubble.sent {
+  background: #3d2f0a;
+  border: 0.5px solid rgba(234, 179, 8, 0.25);
+  color: #fef3c7;
+}
+
+.ai-assistant .message-bubble.received {
+  background: #f5f5f5;
+  border: 0.5px solid rgba(0, 0, 0, 0.06);
+  color: #1a1a1a;
+}
+
+.dark .ai-assistant .message-bubble.received {
+  background: #262626;
+  border: 0.5px solid rgba(255, 255, 255, 0.08);
+  color: #e5e5e5;
+}
+
+/* Bubble tail - sent (right side) */
+.message-bubble.sent::after {
+  content: '';
+  position: absolute;
+  right: -8px;
+  bottom: 0;
+  width: 0;
+  height: 0;
+  border: 8px solid transparent;
+  border-left-color: #d9fdd3;
+  border-bottom-color: #d9fdd3;
+  border-right: 0;
+  border-top: 0;
+}
+
+.dark .message-bubble.sent::after,
+.theme-app-dark .message-bubble.sent::after,
+.theme-standard-dark .message-bubble.sent::after {
+  border-left-color: #005c4b;
+  border-bottom-color: #005c4b;
+}
+
+/* Bubble tail - received (left side) */
+.message-bubble.received::before {
+  content: '';
+  position: absolute;
+  left: -8px;
+  bottom: 0;
+  width: 0;
+  height: 0;
+  border: 8px solid transparent;
+  border-right-color: #ffffff;
+  border-bottom-color: #ffffff;
+  border-left: 0;
+  border-top: 0;
+}
+
+.dark .message-bubble.received::before,
+.theme-app-dark .message-bubble.received::before,
+.theme-standard-dark .message-bubble.received::before {
+  border-right-color: #1f2c33;
+  border-bottom-color: #1f2c33;
+}
+
+/* System Messages - Centered, subtle */
+.wa-system-message {
+  display: flex;
+  justify-content: center;
+  margin: 16px 0;
+}
+
+.wa-system-message span {
+  background: rgba(var(--accent-rgb), 0.1);
+  color: var(--text-secondary);
+  padding: 4px 12px;
+  border-radius: 8px;
+  font-size: 12px;
+  font-weight: 500;
+  backdrop-filter: blur(4px);
+  border: 1px solid rgba(var(--accent-rgb), 0.1);
+}
+
+.dark .wa-system-message span {
+  background: rgba(255, 255, 255, 0.05);
+  border-color: rgba(255, 255, 255, 0.1);
+}
+
+/* Message time stamp */
+.message-bubble .message-footer {
+  display: flex;
+  align-items: center;
+  justify-content: flex-end;
+  gap: 4px;
+  margin-top: 2px;
+  margin-left: 12px;
+  align-self: flex-end;
+  /* This ensures it stays on the right but inside the flow */
+}
+
+.message-bubble .time-text {
+  font-size: 10px;
+  color: rgba(0, 0, 0, 0.45);
+}
+
+.dark .message-bubble .time-text {
+  color: rgba(255, 255, 255, 0.5);
+}
+
+/* Read receipts (double check marks) */
+.message-bubble .read-receipt {
+  display: inline-flex;
+  margin-left: 4px;
+}
+
+.message-bubble .read-receipt.sent {
+  color: rgba(0, 0, 0, 0.4);
+}
+
+.message-bubble .read-receipt.delivered {
+  color: rgba(0, 0, 0, 0.4);
+}
+
+.message-bubble .read-receipt.read {
+  color: #53bdeb;
+}
+
+.dark .message-bubble .read-receipt.sent,
+.dark .message-bubble .read-receipt.delivered {
+  color: rgba(255, 255, 255, 0.5);
+}
+
+/* Legacy user-left style for AI assistant */
+.message-bubble.user-left {
+  margin-right: auto;
+  margin-left: 0;
+}
+
+/* Responsive bubble width tuning */
+@media (max-width: 640px) {
+  .message-bubble {
+    max-width: 85%;
+  }
+}
+
+@media (min-width: 641px) and (max-width: 1024px) {
+  .message-bubble {
+    max-width: 70%;
+  }
+}
+
+@media (min-width: 1025px) {
+  .message-bubble {
+    max-width: 60%;
+  }
+}

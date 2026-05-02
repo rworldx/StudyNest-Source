@@ -1,0 +1,394 @@
+/**
+ * Enhanced Dark Theme Contrast Fixes
+ * Meets WCAG AA standards (4.5:1 contrast ratio for text, 3:1 for interactive elements)
+ */
+
+/* WCAG AA Compliant Dark Theme Colors */
+:root.dark {
+  /* Primary text colors - High contrast */
+  --text-primary-dark: #ffffff;        /* White text on dark backgrounds */
+  --text-secondary-dark: #e5e5e5;      /* Light gray for secondary text */
+  --text-tertiary-dark: #cccccc;       /* Medium gray for tertiary text */
+  --text-muted-dark: #b3b3b3;          /* Slightly darker for muted text */
+  
+  /* Background colors - Improved contrast */
+  --bg-primary-dark: #0f0f0f;          /* Very dark background */
+  --bg-secondary-dark: #1a1a1a;        /* Card backgrounds */
+  --bg-tertiary-dark: #262626;         /* Elevated elements */
+  --bg-quaternary-dark: #333333;       /* Highest elevation */
+  
+  /* Interactive element colors */
+  --interactive-primary-dark: #ffffff; /* White for buttons */
+  --interactive-secondary-dark: #e5e5e5; /* Secondary buttons */
+  --interactive-hover-dark: #f0f0f0;   /* Hover states */
+  
+  /* Border colors */
+  --border-primary-dark: #404040;      /* Strong borders */
+  --border-secondary-dark: #333333;    /* Subtle borders */
+  --border-focus-dark: #ffffff;        /* Focus indicators */
+  
+  /* Glass effect colors - Higher opacity for better contrast */
+  --glass-bg-dark: rgba(255, 255, 255, 0.12);
+  --glass-border-dark: rgba(255, 255, 255, 0.2);
+  --glass-text-dark: rgba(255, 255, 255, 0.95);
+}
+
+/* Enhanced text contrast in dark mode */
+.dark .text-brown-900,
+.dark .dark\:text-brown-100 {
+  color: var(--text-primary-dark) !important;
+  font-weight: 500; /* Slightly bolder for better readability */
+}
+
+.dark .text-brown-800,
+.dark .dark\:text-brown-200 {
+  color: var(--text-secondary-dark) !important;
+  font-weight: 450;
+}
+
+.dark .text-brown-700,
+.dark .dark\:text-brown-300 {
+  color: var(--text-secondary-dark) !important;
+}
+
+.dark .text-brown-600,
+.dark .dark\:text-brown-400 {
+  color: var(--text-tertiary-dark) !important;
+}
+
+.dark .text-brown-500,
+.dark .dark\:text-brown-500 {
+  color: var(--text-muted-dark) !important;
+}
+
+/* Enhanced background contrast */
+.dark .bg-white,
+.dark .dark\:bg-brown-800 {
+  background-color: var(--bg-secondary-dark) !important;
+  border: 1px solid var(--border-secondary-dark);
+}
+
+.dark .bg-brown-50,
+.dark .dark\:bg-brown-700 {
+  background-color: var(--bg-tertiary-dark) !important;
+}
+
+.dark .bg-brown-100,
+.dark .dark\:bg-brown-600 {
+  background-color: var(--bg-quaternary-dark) !important;
+}
+
+/* Enhanced glass elements */
+.dark .glass-element {
+  background: var(--glass-bg-dark) !important;
+  border: 1px solid var(--glass-border-dark) !important;
+  backdrop-filter: blur(16px) saturate(180%);
+  -webkit-backdrop-filter: blur(16px) saturate(180%);
+}
+
+.dark .glass-input {
+  background: rgba(255, 255, 255, 0.95) !important; /* Higher opacity for better contrast */
+  color: #1a1a1a !important; /* Dark text on light background */
+  border: 2px solid var(--border-secondary-dark);
+}
+
+.dark .glass-input:focus {
+  border-color: var(--border-focus-dark) !important;
+  box-shadow: 0 0 0 3px rgba(255, 255, 255, 0.1) !important;
+}
+
+.dark .glass-input::placeholder {
+  color: #666666 !important; /* Darker placeholder for better contrast */
+  opacity: 1;
+}
+
+/* Enhanced button contrast */
+.dark .bg-brown-600,
+.dark .hover\:bg-brown-700 {
+  background-color: #8B5E3C !important;
+  border: 2px solid #A0723D !important;
+  color: #ffffff !important;
+  font-weight: 600;
+}
+
+.dark .bg-brown-600:hover,
+.dark .hover\:bg-brown-700:hover {
+  background-color: #A0723D !important;
+  border-color: #B8824A !important;
+  transform: translateY(-1px);
+  box-shadow: 0 4px 12px rgba(139, 94, 60, 0.3);
+}
+
+/* Enhanced border visibility */
+.dark .border-brown-200,
+.dark .dark\:border-brown-700 {
+  border-color: var(--border-primary-dark) !important;
+}
+
+.dark .border-brown-300,
+.dark .dark\:border-brown-600 {
+  border-color: var(--border-secondary-dark) !important;
+}
+
+/* Enhanced icons visibility */
+.dark .text-brown-600,
+.dark .text-brown-500,
+.dark .text-brown-400 {
+  color: var(--text-tertiary-dark) !important;
+}
+
+.dark svg,
+.dark .icon {
+  color: inherit;
+  opacity: 0.95; /* Slightly more opaque */
+}
+
+/* Enhanced navigation and interactive elements */
+.dark .hover\:bg-brown-100:hover,
+.dark .dark\:hover\:bg-brown-700:hover {
+  background-color: var(--bg-quaternary-dark) !important;
+  color: var(--text-primary-dark) !important;
+}
+
+/* Enhanced form elements */
+.dark select,
+.dark input[type="text"],
+.dark input[type="email"],
+.dark input[type="password"],
+.dark textarea {
+  background-color: rgba(255, 255, 255, 0.95) !important;
+  color: #1a1a1a !important;
+  border: 2px solid var(--border-secondary-dark) !important;
+}
+
+.dark select:focus,
+.dark input:focus,
+.dark textarea:focus {
+  border-color: var(--border-focus-dark) !important;
+  box-shadow: 0 0 0 3px rgba(255, 255, 255, 0.1) !important;
+  outline: none;
+}
+
+/* Enhanced loading states */
+.dark .animate-spin {
+  border-color: var(--text-tertiary-dark);
+  border-top-color: var(--text-primary-dark);
+}
+
+/* Enhanced error states */
+.dark .text-red-600,
+.dark .dark\:text-red-400 {
+  color: #ff6b6b !important; /* Brighter red for better visibility */
+  font-weight: 500;
+}
+
+.dark .text-green-600,
+.dark .dark\:text-green-400 {
+  color: #51cf66 !important; /* Brighter green */
+  font-weight: 500;
+}
+
+.dark .text-yellow-600,
+.dark .dark\:text-yellow-400 {
+  color: #ffd43b !important; /* Brighter yellow */
+  font-weight: 500;
+}
+
+/* Enhanced success states */
+.dark .bg-green-100 {
+  background-color: rgba(81, 207, 102, 0.15) !important;
+  border: 1px solid rgba(81, 207, 102, 0.3);
+}
+
+.dark .bg-red-100 {
+  background-color: rgba(255, 107, 107, 0.15) !important;
+  border: 1px solid rgba(255, 107, 107, 0.3);
+}
+
+.dark .bg-yellow-100 {
+  background-color: rgba(255, 212, 59, 0.15) !important;
+  border: 1px solid rgba(255, 212, 59, 0.3);
+}
+
+/* Enhanced message bubbles */
+.dark .message-bubble.sent {
+  background: linear-gradient(135deg, #8B5E3C, #A0723D) !important;
+  color: #ffffff !important;
+  border: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+.dark .message-bubble.received {
+  background-color: var(--bg-tertiary-dark) !important;
+  color: var(--text-primary-dark) !important;
+  border: 1px solid var(--border-secondary-dark);
+}
+
+/* Enhanced dropdown menus */
+.dark .glass-modal,
+.dark .dropdown-menu {
+  background-color: var(--bg-secondary-dark) !important;
+  border: 2px solid var(--border-primary-dark) !important;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.5) !important;
+}
+
+/* Enhanced tooltips */
+.dark .tooltip {
+  background-color: var(--bg-quaternary-dark) !important;
+  color: var(--text-primary-dark) !important;
+  border: 1px solid var(--border-primary-dark) !important;
+}
+
+/* Enhanced focus indicators for accessibility */
+.dark *:focus {
+  outline: 2px solid var(--border-focus-dark) !important;
+  outline-offset: 2px;
+}
+
+.dark button:focus,
+.dark a:focus,
+.dark input:focus,
+.dark select:focus,
+.dark textarea:focus {
+  box-shadow: 0 0 0 3px rgba(255, 255, 255, 0.2) !important;
+}
+
+/* Enhanced scrollbar for dark theme */
+.dark ::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+
+.dark ::-webkit-scrollbar-track {
+  background: var(--bg-secondary-dark);
+  border-radius: 4px;
+}
+
+.dark ::-webkit-scrollbar-thumb {
+  background: var(--border-primary-dark);
+  border-radius: 4px;
+  border: 1px solid var(--bg-secondary-dark);
+}
+
+.dark ::-webkit-scrollbar-thumb:hover {
+  background: var(--text-tertiary-dark);
+}
+
+/* Enhanced card shadows for depth */
+.dark .shadow-sm {
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.3) !important;
+}
+
+.dark .shadow-md {
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.4) !important;
+}
+
+.dark .shadow-lg {
+  box-shadow: 0 8px 16px rgba(0, 0, 0, 0.5) !important;
+}
+
+.dark .shadow-xl {
+  box-shadow: 0 12px 24px rgba(0, 0, 0, 0.6) !important;
+}
+
+/* Enhanced link contrast */
+.dark a {
+  color: #93c5fd !important; /* Light blue for links */
+  text-decoration: underline;
+  text-decoration-color: rgba(147, 197, 253, 0.4);
+}
+
+.dark a:hover {
+  color: #bfdbfe !important;
+  text-decoration-color: rgba(191, 219, 254, 0.6);
+}
+
+/* Enhanced code blocks if any */
+.dark code,
+.dark pre {
+  background-color: var(--bg-quaternary-dark) !important;
+  color: var(--text-primary-dark) !important;
+  border: 1px solid var(--border-secondary-dark);
+}
+
+/* Enhanced table styles if any */
+.dark table {
+  border-color: var(--border-primary-dark) !important;
+}
+
+.dark th,
+.dark td {
+  border-color: var(--border-secondary-dark) !important;
+  color: var(--text-primary-dark) !important;
+}
+
+.dark th {
+  background-color: var(--bg-tertiary-dark) !important;
+  font-weight: 600;
+}
+
+/* Enhanced glass modal overlay */
+.dark .fullscreen-overlay {
+  background: rgba(0, 0, 0, 0.8) !important;
+  backdrop-filter: blur(8px);
+}
+
+/* Enhanced chip/badge components */
+.dark .glass-chip,
+.dark .badge {
+  background-color: var(--bg-tertiary-dark) !important;
+  color: var(--text-primary-dark) !important;
+  border: 1px solid var(--border-secondary-dark) !important;
+}
+
+/* Enhanced notification styles */
+.dark .notification {
+  background-color: var(--bg-secondary-dark) !important;
+  border: 2px solid var(--border-primary-dark) !important;
+  color: var(--text-primary-dark) !important;
+}
+
+/* Enhanced skeleton loading states */
+.dark .skeleton {
+  background: linear-gradient(
+    90deg,
+    var(--bg-tertiary-dark) 25%,
+    var(--bg-quaternary-dark) 50%,
+    var(--bg-tertiary-dark) 75%
+  ) !important;
+  background-size: 200% 100%;
+}
+
+/* Media queries for high contrast preferences */
+@media (prefers-contrast: high) {
+  .dark {
+    --text-primary-dark: #ffffff;
+    --text-secondary-dark: #ffffff;
+    --text-tertiary-dark: #e5e5e5;
+    --bg-primary-dark: #000000;
+    --bg-secondary-dark: #1a1a1a;
+    --border-primary-dark: #ffffff;
+  }
+}
+
+/* Reduced motion for accessibility */
+@media (prefers-reduced-motion: reduce) {
+  .dark * {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}
+
+/* Print styles for dark theme */
+@media print {
+  .dark {
+    background: white !important;
+    color: black !important;
+  }
+  
+  .dark * {
+    background: transparent !important;
+    color: black !important;
+    border-color: black !important;
+  }
+}

@@ -1,0 +1,111 @@
+/* ==========================
+   Chat/AI Page Layout (with floating nav pill)
+   ========================== */
+.chat-page-container {
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+  /* Account for floating nav pill */
+  padding-bottom: 100px;
+}
+
+.chat-messages-area {
+  flex: 1;
+  overflow-y: auto;
+  /* Extra bottom space for scroll clearance */
+  padding-bottom: 20px;
+}
+
+.chat-input-wrapper {
+  position: relative;
+  z-index: 10;
+  /* Ensure input is above content but below nav pill */
+}
+
+/* ==========================
+   Page Container for all dashboard pages
+   ========================== */
+.page-content-container {
+  min-height: 100%;
+  padding-bottom: calc(var(--sn-bottom-nav-h, 96px) + env(safe-area-inset-bottom));
+  /* Safe area for floating nav pill */
+}
+
+/* ==========================
+   Floating Glass Page Layout (2026 Premium)
+   - Content floats on glass tray
+   - Never touches screen edges
+   ========================== */
+
+.page-glass-wrapper {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+  padding: 24px;
+  margin: 16px;
+  max-width: 1400px;
+  margin-left: auto;
+  margin-right: auto;
+  background: rgba(255, 255, 255, 0.02);
+  backdrop-filter: blur(15px) saturate(120%);
+  -webkit-backdrop-filter: blur(15px) saturate(120%);
+  border-radius: 32px;
+  border: 1px solid rgba(255, 255, 255, 0.05);
+  box-shadow: 0 8px 32px rgba(0, 0, 0, 0.08);
+  min-height: calc(100vh - 180px);
+  padding-bottom: calc(var(--sn-bottom-nav-h, 96px) + env(safe-area-inset-bottom));
+}
+
+.theme-app-light .page-glass-wrapper,
+.theme-standard-light .page-glass-wrapper {
+  background: rgba(255, 255, 255, 0.8);
+  backdrop-filter: blur(40px) saturate(150%);
+  -webkit-backdrop-filter: blur(40px) saturate(150%);
+  border: 1px solid rgba(255, 255, 255, 0.2);
+  box-shadow: 0 8px 32px rgba(0, 0, 0, 0.06);
+}
+
+.theme-app-dark .page-glass-wrapper,
+.theme-standard-dark .page-glass-wrapper {
+  background: rgba(0, 0, 0, 0.2);
+  border: 1px solid rgba(255, 255, 255, 0.03);
+}
+
+/* Glass Page Header */
+.page-glass-header {
+  padding: 12px 16px;
+  background: rgba(255, 255, 255, 0.04);
+  border-radius: 20px;
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  margin-bottom: 8px;
+}
+
+@media (min-width: 640px) {
+  .page-glass-header {
+    padding: 20px 24px;
+  }
+}
+
+.theme-app-light .page-glass-header,
+.theme-standard-light .page-glass-header {
+  background: rgba(255, 255, 255, 0.6);
+  border: 1px solid rgba(0, 0, 0, 0.05);
+}
+
+.page-glass-header h1 {
+  font-size: 1.25rem;
+  font-weight: 600;
+  letter-spacing: 0.02em;
+  color: var(--text-primary);
+}
+
+@media (min-width: 640px) {
+  .page-glass-header h1 {
+    font-size: 1.75rem;
+  }
+}
+
+.page-glass-header p {
+  color: var(--text-secondary);
+  margin-top: 4px;
+}

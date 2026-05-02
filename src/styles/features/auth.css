@@ -1,0 +1,257 @@
+/* Microphone permission request styles */
+.mic-permission-popup {
+  backdrop-filter: blur(8px);
+  background: rgba(255, 255, 255, 0.95);
+}
+
+.dark .mic-permission-popup {
+  background: rgba(0, 0, 0, 0.8);
+}
+/* ══════════════════════════════════════════
+   StudyNest Auth Animations
+   Educational themed — floating study icons
+   ══════════════════════════════════════════ */
+
+/* --- Card entrance (spring bounce) --- */
+.auth-card-animated {
+  animation: authCardEntrance 0.8s cubic-bezier(0.34, 1.56, 0.64, 1) both;
+}
+
+@keyframes authCardEntrance {
+  0% {
+    opacity: 0;
+    transform: translateY(40px) scale(0.92);
+    filter: blur(4px);
+  }
+
+  60% {
+    opacity: 1;
+    filter: blur(0px);
+  }
+
+  100% {
+    opacity: 1;
+    transform: translateY(0) scale(1);
+    filter: blur(0px);
+  }
+}
+
+/* --- Content layer (above particles) --- */
+.auth-content {
+  position: relative;
+  z-index: 1;
+}
+
+/* --- Floating educational particles (page background layer) --- */
+.auth-page {
+  position: relative;
+  overflow: hidden;
+  isolation: isolate;
+}
+
+.auth-edu-particles {
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  z-index: 1;
+}
+
+
+.auth-card-layer {
+  position: relative;
+  z-index: 10;
+}
+
+.auth-edu-particles span {
+  position: absolute;
+  display: block;
+  width: 24px;
+  height: 24px;
+  /* Default (Light Theme): Darker, anchor-heavy icons */
+  color: rgba(87, 57, 45, 0.32);
+  opacity: 0.28;
+  animation: eduDrift 8s ease-in-out infinite;
+}
+
+.dark .auth-edu-particles span,
+.theme-app-dark .auth-edu-particles span,
+.theme-standard-dark .auth-edu-particles span {
+  /* Dark Theme: Lighter, "glowing" icons */
+  color: rgba(255, 255, 255, 0.45);
+  opacity: 0.4;
+}
+
+.auth-edu-particles span svg {
+  width: 100%;
+  height: 100%;
+  display: block;
+}
+
+/* Scattered absolute positions for true background layer */
+.auth-edu-particles span:nth-child(1) { top: 8%; left: 10%; animation-duration: 6s; animation-delay: 0s; }
+.auth-edu-particles span:nth-child(2) { top: 14%; left: 78%; animation-duration: 5s; animation-delay: 0.8s; }
+.auth-edu-particles span:nth-child(3) { top: 26%; left: 18%; animation-duration: 7s; animation-delay: 1.5s; width: 32px; height: 32px; }
+.auth-edu-particles span:nth-child(4) { top: 30%; left: 84%; animation-duration: 5.5s; animation-delay: 0.3s; }
+.auth-edu-particles span:nth-child(5) { top: 48%; left: 8%; animation-duration: 7.5s; animation-delay: 1s; width: 28px; height: 28px; }
+.auth-edu-particles span:nth-child(6) { top: 56%; left: 88%; animation-duration: 6s; animation-delay: 2s; }
+.auth-edu-particles span:nth-child(7) { top: 70%; left: 14%; animation-duration: 6.5s; animation-delay: 3s; width: 20px; height: 20px; }
+.auth-edu-particles span:nth-child(8) { top: 76%; left: 80%; animation-duration: 4.5s; animation-delay: 2.5s; }
+.auth-edu-particles span:nth-child(9) { top: 85%; left: 25%; animation-duration: 7s; animation-delay: 4s; }
+.auth-edu-particles span:nth-child(10) { top: 12%; left: 45%; animation-duration: 5.5s; animation-delay: 2.5s; width: 30px; height: 30px; }
+.auth-edu-particles span:nth-child(11) { top: 90%; left: 65%; animation-duration: 6.5s; animation-delay: 1.2s; }
+.auth-edu-particles span:nth-child(12) { top: 40%; left: 95%; animation-duration: 8s; animation-delay: 3.5s; }
+.auth-edu-particles span:nth-child(13) { top: 60%; left: 5%; animation-duration: 6.2s; animation-delay: 0.5s; width: 26px; height: 26px; }
+.auth-edu-particles span:nth-child(14) { top: 20%; left: 90%; animation-duration: 5s; animation-delay: 1.8s; }
+.auth-edu-particles span:nth-child(15) { top: 95%; left: 40%; animation-duration: 7.2s; animation-delay: 2.2s; }
+.auth-edu-particles span:nth-child(16) { top: 50%; left: 75%; animation-duration: 5.8s; animation-delay: 0.9s; width: 22px; height: 22px; }
+
+/* Gentle drift — icons sway softly in place (background layer) */
+@keyframes eduDrift {
+  0% {
+    transform: translateY(0) rotate(0deg) scale(1);
+  }
+
+  25% {
+    transform: translateY(-12px) rotate(5deg) scale(1.05);
+  }
+
+  50% {
+    transform: translateY(-4px) rotate(-3deg) scale(0.98);
+  }
+
+  75% {
+    transform: translateY(-16px) rotate(4deg) scale(1.03);
+  }
+
+  100% {
+    transform: translateY(0) rotate(0deg) scale(1);
+  }
+}
+
+/* --- Staggered child reveals --- */
+.auth-content>* {
+  animation: authChildReveal 0.5s cubic-bezier(0.22, 1, 0.36, 1) both;
+}
+
+.auth-content>*:nth-child(1) {
+  animation-delay: 0.15s;
+}
+
+.auth-content>*:nth-child(2) {
+  animation-delay: 0.25s;
+}
+
+.auth-content>*:nth-child(3) {
+  animation-delay: 0.35s;
+}
+
+.auth-content>*:nth-child(4) {
+  animation-delay: 0.45s;
+}
+
+.auth-content>*:nth-child(5) {
+  animation-delay: 0.55s;
+}
+
+@keyframes authChildReveal {
+  from {
+    opacity: 0;
+    transform: translateY(12px);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* --- Logo shimmer on load --- */
+.auth-logo-shimmer {
+  animation: logoShimmer 2s 0.8s ease-in-out;
+}
+
+@keyframes logoShimmer {
+  0% { filter: brightness(1); }
+  25% { filter: brightness(1.4) drop-shadow(0 0 8px var(--accent, #8B5E3C)); }
+  50% { filter: brightness(1); }
+  75% { filter: brightness(1.2) drop-shadow(0 0 4px var(--accent, #8B5E3C)); }
+  100% { filter: brightness(1); }
+}
+
+/* --- Respect reduced motion --- */
+@media (prefers-reduced-motion: reduce) {
+
+  .auth-card-animated,
+  .auth-card-animated > *,
+  .auth-logo-shimmer {
+    animation: none !important;
+    opacity: 1 !important;
+    transform: none !important;
+    filter: none !important;
+  }
+
+  .auth-edu-particles span {
+    animation: none !important;
+    opacity: 0.15 !important;
+  }
+  
+  .theme-app-dark .auth-edu-particles span,
+  .theme-standard-dark .auth-edu-particles span,
+  .dark .auth-edu-particles span {
+    opacity: 0.35 !important;
+  }
+}
+
+/* ══════════════════════════════════════════
+   Inner-card particle overrides
+   Ensures local distribution differs from page distribution
+   ══════════════════════════════════════════ */
+
+.landing-glass-card-static {
+  position: relative;
+  overflow: hidden;
+}
+
+/* 
+   Direct child selector override to beat landing.css ".landing-glass-card-static > *"
+   Specifically reclaims position: absolute so height doesn't collapse to 0.
+*/
+.landing-glass-card-static > .auth-edu-particles--inside {
+  position: absolute !important;
+  inset: 0 !important;
+  z-index: 0 !important;
+  pointer-events: none;
+}
+
+/* Subtle visibility for inner card icons across all themes */
+.landing-glass-card-static > .auth-edu-particles--inside span {
+  /* Default (Light Theme): Lowered opacity for subtle background hint */
+  color: rgba(67, 40, 24, 0.45) !important;
+  opacity: 0.18 !important;
+}
+
+.dark .landing-glass-card-static > .auth-edu-particles--inside span,
+.theme-app-dark .landing-glass-card-static > .auth-edu-particles--inside span,
+.theme-standard-dark .landing-glass-card-static > .auth-edu-particles--inside span {
+  /* Dark Theme: Softened glow for inner icons */
+  color: rgba(255, 255, 255, 0.45) !important;
+  opacity: 0.22 !important;
+}
+
+/* REAL card distribution */
+.auth-edu-particles.auth-edu-particles--inside span:nth-child(1)  { top: 10%; left: 10%; }
+.auth-edu-particles.auth-edu-particles--inside span:nth-child(2)  { top: 12%; left: 78%; }
+.auth-edu-particles.auth-edu-particles--inside span:nth-child(3)  { top: 24%; left: 20%; }
+.auth-edu-particles.auth-edu-particles--inside span:nth-child(4)  { top: 26%; left: 72%; }
+.auth-edu-particles.auth-edu-particles--inside span:nth-child(5)  { top: 38%; left: 8%; }
+.auth-edu-particles.auth-edu-particles--inside span:nth-child(6)  { top: 42%; left: 82%; }
+.auth-edu-particles.auth-edu-particles--inside span:nth-child(7)  { top: 54%; left: 16%; }
+.auth-edu-particles.auth-edu-particles--inside span:nth-child(8)  { top: 56%; left: 74%; }
+.auth-edu-particles.auth-edu-particles--inside span:nth-child(9)  { top: 68%; left: 12%; }
+.auth-edu-particles.auth-edu-particles--inside span:nth-child(10) { top: 18%; left: 48%; }
+.auth-edu-particles.auth-edu-particles--inside span:nth-child(11) { top: 74%; left: 58%; }
+.auth-edu-particles.auth-edu-particles--inside span:nth-child(12) { top: 46%; left: 88%; }
+.auth-edu-particles.auth-edu-particles--inside span:nth-child(13) { top: 82%; left: 8%; }
+.auth-edu-particles.auth-edu-particles--inside span:nth-child(14) { top: 32%; left: 88%; }
+.auth-edu-particles.auth-edu-particles--inside span:nth-child(15) { top: 86%; left: 38%; }
+.auth-edu-particles.auth-edu-particles--inside span:nth-child(16) { top: 62%; left: 68%; }

@@ -1,0 +1,334 @@
+/* ==========================
+   Rose Glass Theme - Component Overrides
+   Premium pink glassmorphism styling
+   ========================== */
+
+/* Rose Glass - Enhanced glass effects with pink saturation */
+.theme-rose-light .glass-card,
+.theme-rose-light .glass-element {
+  background: rgba(255, 240, 245, 0.12);
+  border: 1px solid rgba(255, 182, 193, 0.25);
+  backdrop-filter: blur(25px) saturate(160%);
+  -webkit-backdrop-filter: blur(25px) saturate(160%);
+  box-shadow: 0 8px 32px rgba(255, 105, 135, 0.08);
+}
+
+.theme-rose-light .glass-modal {
+  background: rgba(255, 245, 247, 0.85);
+  border: 1px solid rgba(255, 182, 193, 0.35);
+  backdrop-filter: blur(40px) saturate(160%);
+  -webkit-backdrop-filter: blur(40px) saturate(160%);
+  box-shadow: 0 16px 64px rgba(255, 105, 135, 0.15);
+}
+
+/* Rose Glass - Navigation Pill with rose-gold stroke */
+/* Rose Glass - "Clear Crystal" Navigation Bar
+   Arctic White glass with Diamond stroke for high contrast */
+.theme-rose-light .glass-nav-pill {
+  /* Arctic White Glass - pure white with low opacity for "cooling" effect */
+  background: rgba(255, 255, 255, 0.12);
+
+  /* Diamond Stroke - thicker, more visible border */
+  border: 1.5px solid rgba(255, 255, 255, 0.4);
+
+  /* Extra blur to soften the pink background into unrecognizable glow */
+  backdrop-filter: blur(40px) saturate(180%);
+  -webkit-backdrop-filter: blur(40px) saturate(180%);
+
+  /* Outer glow to define shape against pink background */
+  box-shadow:
+    0 0 20px rgba(255, 182, 193, 0.4),
+    0 8px 32px rgba(0, 0, 0, 0.08),
+    inset 0 1px 0 rgba(255, 255, 255, 0.3);
+}
+
+/* Icon styling - Deep Berry color for contrast */
+.theme-rose-light .glass-nav-pill .nav-item {
+  color: #4A3036;
+  transition: all 0.3s ease;
+}
+
+.theme-rose-light .glass-nav-pill .nav-item svg,
+.theme-rose-light .glass-nav-pill .nav-item [class*="icon"] {
+  color: #4A3036;
+}
+
+/* Active state - Pink neon glow effect */
+.theme-rose-light .glass-nav-pill .nav-item.active {
+  background: rgba(255, 133, 161, 0.25);
+  color: #FF85A1;
+  box-shadow:
+    0 0 12px rgba(255, 133, 161, 0.5),
+    inset 0 0 8px rgba(255, 133, 161, 0.2);
+}
+
+.theme-rose-light .glass-nav-pill .nav-item.active svg,
+.theme-rose-light .glass-nav-pill .nav-item.active [class*="icon"] {
+  color: #FF85A1;
+  filter: drop-shadow(0 0 4px rgba(255, 133, 161, 0.6));
+}
+
+/* Hover state - subtle lift with berry tint */
+.theme-rose-light .glass-nav-pill .nav-item:hover:not(.active) {
+  background: rgba(255, 255, 255, 0.15);
+  color: #D64D6A;
+}
+
+.theme-rose-light .glass-nav-pill .nav-item:hover:not(.active) svg,
+.theme-rose-light .glass-nav-pill .nav-item:hover:not(.active) [class*="icon"] {
+  color: #D64D6A;
+}
+
+/* Rose Glass - Bottom Navigation (legacy support) */
+.theme-rose-light .bottom-nav {
+  background: rgba(255, 255, 255, 0.12);
+  border: 1.5px solid rgba(255, 255, 255, 0.4);
+  backdrop-filter: blur(40px) saturate(180%);
+  -webkit-backdrop-filter: blur(40px) saturate(180%);
+  box-shadow:
+    0 0 20px rgba(255, 182, 193, 0.4),
+    0 -4px 24px rgba(0, 0, 0, 0.06);
+}
+
+.theme-rose-light .bottom-nav .nav-item {
+  color: #4A3036;
+}
+
+.theme-rose-light .bottom-nav .nav-item.active {
+  color: #FF85A1;
+}
+
+.theme-rose-light .bottom-nav .nav-item.active .icon,
+.theme-rose-light .bottom-nav .nav-item.active svg {
+  color: #FF85A1 !important;
+  filter: drop-shadow(0 0 4px rgba(255, 133, 161, 0.6));
+}
+
+/* Rose Glass - Buttons with pink gradient */
+.theme-rose-light .btn-solid,
+.theme-rose-light .bg-gradient-brown {
+  background: linear-gradient(135deg, #FF85A1 0%, #FFB6C1 100%) !important;
+  border: none;
+  box-shadow: 0 4px 16px rgba(255, 133, 161, 0.3);
+}
+
+.theme-rose-light .btn-solid:hover,
+.theme-rose-light .bg-gradient-brown:hover {
+  background: linear-gradient(135deg, #FF6B8A 0%, #FF85A1 100%) !important;
+  box-shadow: 0 6px 24px rgba(255, 133, 161, 0.4);
+}
+
+.theme-rose-light .landing-cta-section.bg-gradient-brown {
+  background: linear-gradient(135deg, #FF6B8A 0%, #FF85A1 100%) !important;
+  box-shadow: 0 6px 24px rgba(255, 133, 161, 0.4);
+}
+
+/* Rose Glass - Input fields */
+.theme-rose-light .glass-input,
+.theme-rose-light input,
+.theme-rose-light textarea,
+.theme-rose-light select {
+  background: #FFF8FA !important;
+  border-color: #FFD1DC !important;
+  color: #4A3036 !important;
+}
+
+.theme-rose-light .glass-input:focus,
+.theme-rose-light input:focus,
+.theme-rose-light textarea:focus,
+.theme-rose-light select:focus {
+  border-color: #FF85A1 !important;
+  box-shadow: 0 0 0 3px rgba(255, 133, 161, 0.2) !important;
+}
+
+.theme-rose-light .glass-input::placeholder,
+.theme-rose-light input::placeholder,
+.theme-rose-light textarea::placeholder {
+  color: #B08B93 !important;
+}
+
+/* Rose Glass - WhatsApp Chat Bubbles */
+.theme-rose-light .wa-bubble-sent {
+  background: linear-gradient(135deg, #FFD1DC 0%, #FFC1CC 100%) !important;
+  border: 0.5px solid rgba(255, 133, 161, 0.3) !important;
+  color: #4A3036 !important;
+}
+
+.theme-rose-light .wa-bubble-received {
+  background: #FFF8FA !important;
+  border: 0.5px solid rgba(255, 209, 220, 0.5) !important;
+  color: #4A3036 !important;
+}
+
+/* Rose Glass - Chat background pattern */
+.theme-rose-light .chat-background {
+  background: linear-gradient(135deg, #FFF5F7 0%, #FCE4EC 100%);
+}
+
+/* Rose Glass - Meeting Room */
+.theme-rose-light .meeting-glass-wrapper {
+  background: linear-gradient(135deg, rgba(255, 245, 247, 0.95) 0%, rgba(252, 228, 236, 0.95) 100%);
+}
+
+.theme-rose-light .video-tile {
+  background: rgba(255, 240, 245, 0.4);
+  border: 1px solid rgba(255, 182, 193, 0.3);
+  box-shadow: 0 8px 32px rgba(255, 105, 135, 0.1);
+}
+
+
+
+/* Rose Glass - AI Assistant */
+.theme-rose-light .ai-chat-window {
+  background: rgba(255, 245, 247, 0.6);
+  border: 1px solid rgba(255, 182, 193, 0.25);
+}
+
+.theme-rose-light .ai-message-bubble.ai {
+  background: rgba(255, 240, 245, 0.8);
+  border: 1px solid rgba(255, 182, 193, 0.3);
+  box-shadow: 0 0 15px rgba(255, 133, 161, 0.1);
+}
+
+.theme-rose-light .ai-message-bubble.user {
+  background: linear-gradient(135deg, #FF85A1 0%, #FFB6C1 100%);
+  color: white;
+}
+
+/* Rose Glass - AI thinking animation */
+@keyframes rosePulse {
+
+  0%,
+  100% {
+    box-shadow: 0 0 10px rgba(255, 133, 161, 0.2);
+  }
+
+  50% {
+    box-shadow: 0 0 25px rgba(255, 133, 161, 0.5);
+  }
+}
+
+.theme-rose-light .ai-thinking {
+  animation: rosePulse 1.5s ease-in-out infinite;
+}
+
+/* Rose Glass - Sidebar and Header */
+.theme-rose-light .glass-header {
+  background: rgba(255, 245, 247, 0.8);
+  border-bottom: 1px solid rgba(255, 182, 193, 0.3);
+  backdrop-filter: blur(25px) saturate(160%);
+  -webkit-backdrop-filter: blur(25px) saturate(160%);
+}
+
+.theme-rose-light .sidebar,
+.theme-rose-light .glass-sidebar {
+  background: rgba(255, 245, 247, 0.75);
+  border-right: 1px solid rgba(255, 182, 193, 0.25);
+  backdrop-filter: blur(25px) saturate(160%);
+  -webkit-backdrop-filter: blur(25px) saturate(160%);
+}
+
+/* Rose Glass - Cards and Content */
+.theme-rose-light .glass-content-card {
+  background: rgba(255, 245, 247, 0.6);
+  border: 1px solid rgba(255, 182, 193, 0.2);
+}
+
+.theme-rose-light .glass-content-card:hover {
+  border-color: rgba(255, 133, 161, 0.4);
+  box-shadow: 0 8px 24px rgba(255, 105, 135, 0.12);
+}
+
+.theme-rose-light .glass-stats-card {
+  background: rgba(255, 240, 245, 0.5);
+  border: 1px solid rgba(255, 182, 193, 0.25);
+}
+
+/* Rose Glass - Inset buttons and filters */
+.theme-rose-light .glass-inset-btn {
+  background: rgba(255, 133, 161, 0.08);
+  border: 1px solid rgba(255, 182, 193, 0.2);
+  color: #6B4A52;
+}
+
+.theme-rose-light .glass-inset-btn:hover,
+.theme-rose-light .glass-inset-btn.active {
+  background: rgba(255, 133, 161, 0.2);
+  border-color: rgba(255, 133, 161, 0.4);
+  color: #FF85A1;
+}
+
+/* Rose Glass - Links and accents */
+.theme-rose-light a {
+  color: #D64D6A;
+}
+
+.theme-rose-light a:hover {
+  color: #FF85A1;
+}
+
+/* Rose Glass - Selection color */
+.theme-rose-light ::selection {
+  background: rgba(255, 133, 161, 0.3);
+  color: #4A3036;
+}
+
+/* Rose Glass - Scrollbar */
+.theme-rose-light ::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+
+.theme-rose-light ::-webkit-scrollbar-track {
+  background: rgba(255, 240, 245, 0.5);
+}
+
+.theme-rose-light ::-webkit-scrollbar-thumb {
+  background: rgba(255, 182, 193, 0.5);
+  border-radius: 4px;
+}
+
+.theme-rose-light ::-webkit-scrollbar-thumb:hover {
+  background: rgba(255, 133, 161, 0.6);
+}
+
+/* Rose Glass - Status indicators */
+.theme-rose-light .online-indicator {
+  background: #4CAF50;
+  box-shadow: 0 0 8px rgba(76, 175, 80, 0.4);
+}
+
+.theme-rose-light .badge,
+.theme-rose-light .notification-badge {
+  background: #FF85A1;
+  color: white;
+}
+
+/* Rose Glass - Dashboard specific */
+.theme-rose-light .page-glass-wrapper {
+  background: rgba(255, 245, 247, 0.5);
+  border: 1px solid rgba(255, 182, 193, 0.2);
+}
+
+.theme-rose-light .page-glass-header h2,
+.theme-rose-light .page-glass-header h1 {
+  color: #4A3036;
+}
+
+/* Rose Glass - Form elements */
+.theme-rose-light .glass-form {
+  background: rgba(255, 248, 250, 0.9);
+  border: 1px solid rgba(255, 209, 220, 0.4);
+}
+
+/* Rose Glass - Dividers */
+.theme-rose-light hr,
+.theme-rose-light .divider {
+  border-color: rgba(255, 182, 193, 0.3);
+}
+
+/* Rose Glass - Skeleton loading */
+.theme-rose-light .skeleton {
+  background: linear-gradient(90deg, #FFE4EC 25%, #FFF0F5 50%, #FFE4EC 75%);
+  background-size: 200% 100%;
+}

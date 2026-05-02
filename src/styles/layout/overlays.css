@@ -1,0 +1,113 @@
+/* Header inside overlay */
+/* ==========================
+   Glass Header (2026 Premium Floating Style)
+   ========================== */
+.glass-header {
+  background: rgba(255, 255, 255, 0.06);
+  backdrop-filter: blur(20px) saturate(130%);
+  -webkit-backdrop-filter: blur(20px) saturate(130%);
+  border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+  box-shadow: 0 4px 24px rgba(0, 0, 0, 0.06);
+}
+
+/* Dark theme header */
+.theme-app-dark .glass-header,
+.theme-standard-dark .glass-header {
+  background: rgba(0, 0, 0, 0.4);
+  border-bottom: 1px solid rgba(255, 255, 255, 0.06);
+}
+
+/* Light theme header - darker for contrast */
+.theme-app-light .glass-header,
+.theme-standard-light .glass-header {
+  background: rgba(255, 255, 255, 0.75);
+  border-bottom: 1px solid rgba(0, 0, 0, 0.06);
+}
+
+/* ==========================
+   Glass Sidebar (2026 Premium Floating Style)
+   ========================== */
+.glass-sidebar {
+  background: rgba(255, 255, 255, 0.08);
+  backdrop-filter: blur(30px) saturate(150%);
+  -webkit-backdrop-filter: blur(30px) saturate(150%);
+  border-right: 1px solid rgba(255, 255, 255, 0.1);
+  box-shadow: 4px 0 32px rgba(0, 0, 0, 0.1);
+}
+
+/* Dark theme sidebar */
+.theme-app-dark .glass-sidebar,
+.theme-standard-dark .glass-sidebar {
+  background: rgba(0, 0, 0, 0.5);
+  border-right: 1px solid rgba(255, 255, 255, 0.06);
+}
+
+/* Light theme sidebar */
+.theme-app-light .glass-sidebar,
+.theme-standard-light .glass-sidebar {
+  background: rgba(255, 255, 255, 0.8);
+  border-right: 1px solid rgba(0, 0, 0, 0.06);
+}
+
+/* Sidebar menu items */
+.glass-sidebar .sidebar-item {
+  padding: 12px 16px;
+  border-radius: 12px;
+  color: var(--text-secondary);
+  transition: all 0.2s ease;
+}
+
+.glass-sidebar .sidebar-item:hover {
+  background: rgba(255, 255, 255, 0.1);
+  color: var(--text-primary);
+}
+
+.theme-app-light .glass-sidebar .sidebar-item:hover,
+.theme-standard-light .glass-sidebar .sidebar-item:hover {
+  background: rgba(0, 0, 0, 0.05);
+}
+
+.glass-section {
+  background: var(--glass-bg);
+  border: 1px solid var(--glass-border);
+  border-radius: 16px;
+  padding: 16px;
+}
+
+.glass-section-center {
+  display: flex;
+  justify-content: center;
+  padding: 16px;
+}
+
+.glass-upload-modern {
+  background: color-mix(in oklab, var(--accent-color) 4%, var(--modal-base-bg));
+  backdrop-filter: blur(16px);
+  border: 2px dashed color-mix(in oklab, var(--accent-color) 30%, transparent);
+  border-radius: 16px;
+  padding: 24px;
+  text-align: center;
+  transition: all 0.3s ease;
+}
+
+.glass-upload-modern:hover {
+  border-color: var(--accent-color);
+  background: color-mix(in oklab, var(--accent-color) 6%, transparent);
+}
+
+.glass-avatar-large {
+  width: 96px;
+  height: 96px;
+  border-radius: 50%;
+  overflow: hidden;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.glass-upload-actions {
+  display: flex;
+  gap: 8px;
+  justify-content: center;
+  margin-top: 12px;
+}

@@ -1,0 +1,259 @@
+/* Forms: inputs and selects adopt glass chrome */
+.glass-form {
+  background: var(--glass-bg);
+  border: 1px solid var(--glass-border);
+  backdrop-filter: blur(14px) saturate(120%);
+  -webkit-backdrop-filter: blur(14px) saturate(120%);
+  border-radius: 12px;
+  transition: border-color 0.2s cubic-bezier(0.4, 0, 0.2, 1), box-shadow 0.2s cubic-bezier(0.4, 0, 0.2, 1), background-color 0.2s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+/* Legacy glass-input - now uses clean solid style (2026 redesign) */
+.glass-input {
+  background: var(--input-bg);
+  border: 1.5px solid var(--input-border);
+  border-radius: 10px;
+  padding: 12px 16px;
+  transition: border-color 0.2s ease, box-shadow 0.2s ease, background-color 0.2s ease, color 0.2s ease;
+  color: var(--text-primary);
+  font-weight: 500;
+}
+
+/* Fix icon overlap in auth forms */
+.glass-form .glass-input {
+  padding-left: 42px !important;
+  /* More space for icon */
+}
+
+.glass-form .auth-field-icon:not(button) {
+  pointer-events: none;
+  /* Don't block input clicks - but allow buttons (eye toggle) */
+}
+
+.glass-form button.auth-field-icon {
+  pointer-events: auto;
+  /* Eye toggle must be clickable */
+  cursor: pointer;
+}
+
+.glass-input:focus {
+  border-color: var(--accent-color);
+  outline: none;
+  box-shadow: 0 0 0 3px color-mix(in srgb, var(--accent-color) 15%, transparent);
+}
+
+.glass-input::placeholder {
+  color: var(--text-tertiary);
+}
+
+/* Modern username status styling (Instagram-like) */
+.status-indicator .status-badge {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 20px;
+  height: 20px;
+  border-radius: 9999px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.12);
+}
+
+.status-indicator .status-badge.green {
+  background: #10b981;
+  color: #fff;
+  animation: popIn 180ms cubic-bezier(0.34, 1.56, 0.64, 1);
+}
+
+.status-indicator .status-badge.red {
+  background: #ef4444;
+  color: #fff;
+  animation: popIn 180ms cubic-bezier(0.34, 1.56, 0.64, 1);
+}
+
+.status-indicator .status-label {
+  font-size: 12px;
+  color: var(--text-secondary);
+  animation: fadeIn 220ms ease;
+}
+
+.status-indicator .status-label.available {
+  color: #10b981;
+}
+
+.status-indicator .status-label.taken {
+  color: #ef4444;
+}
+
+.status-indicator .status-label.checking {
+  color: var(--text-tertiary);
+}
+
+@keyframes popIn {
+  0% {
+    transform: scale(0.9);
+    opacity: 0;
+  }
+
+  60% {
+    transform: scale(1.1);
+    opacity: 1;
+  }
+
+  100% {
+    transform: scale(1);
+  }
+}
+
+/* ENHANCED: Input contrast for login/signup (2026 redesign - solid style) */
+.dark .glass-input {
+  background: #1a1a1a;
+  color: #ffffff;
+  border: 1.5px solid #333333;
+}
+
+.dark .glass-input:focus {
+  background: #1f1f1f;
+  border-color: var(--accent-color);
+  box-shadow: 0 0 0 3px color-mix(in srgb, var(--accent-color) 20%, transparent);
+}
+
+.dark .glass-form .absolute>svg,
+.dark .glass-form .absolute [class*="h-5 w-5"],
+.dark .glass-form .absolute [class*="h-4 w-4"] {
+  color: #666666 !important;
+  /* Darker icon color for better contrast on light input */
+  opacity: 0.8;
+}
+
+/* Also target the icon element itself when it's positioned absolutely (react-icons renders svg as the element) */
+.dark .glass-form .absolute {
+  color: #666666 !important;
+  /* Darker for contrast */
+}
+
+/* Fallback: any svg inside form containers in dark mode */
+.dark .glass-form svg {
+  color: #666666 !important;
+}
+
+/* Enforce dark icons for auth forms specifically */
+.theme-app-dark .glass-form .absolute svg,
+.theme-standard-dark .glass-form .absolute svg,
+.theme-app-dark .glass-form svg,
+.theme-standard-dark .glass-form svg {
+  color: #a18072 !important;
+  /* brown-600 */
+  stroke: currentColor !important;
+  stroke-width: 2 !important;
+  opacity: 1 !important;
+}
+
+/* Strongest selector for auth field icons to override any framework styles */
+.dark .auth-field-icon,
+.dark .auth-field-icon svg,
+.dark .auth-field-icon path {
+  color: #a18072 !important;
+  /* brown-600 */
+  stroke: #a18072 !important;
+  stroke-width: 2 !important;
+  opacity: 1 !important;
+}
+
+/* Ensure same override for explicit theme classes even if dark class is absent */
+.theme-app-dark .auth-field-icon,
+.theme-app-dark .auth-field-icon svg,
+.theme-app-dark .auth-field-icon path,
+.theme-standard-dark .auth-field-icon,
+.theme-standard-dark .auth-field-icon svg,
+.theme-standard-dark .auth-field-icon path {
+  color: #a18072 !important;
+  /* brown-600 */
+  stroke: #a18072 !important;
+  stroke-width: 2 !important;
+  opacity: 1 !important;
+}
+
+/* Placeholder visibility - Modern X/Twitter Style */
+.glass-input::placeholder {
+  color: #9ca3af !important;
+  /* gray-400 - subtle and modern */
+  opacity: 0.65;
+  font-weight: 400;
+  font-size: 0.9375rem;
+  /* 15px - slightly smaller for subtlety */
+  letter-spacing: 0.01em;
+}
+
+.dark .glass-input::placeholder {
+  color: #6b7280 !important;
+  /* gray-500 - more subtle in dark mode */
+  opacity: 0.55;
+  font-weight: 400;
+  font-size: 0.9375rem;
+  /* 15px - slightly smaller */
+  letter-spacing: 0.01em;
+}
+
+/* Textarea placeholders - even more subtle */
+textarea.glass-input::placeholder {
+  font-size: 0.875rem;
+  /* 14px - smaller for textareas */
+  opacity: 0.6;
+}
+
+.dark textarea.glass-input::placeholder {
+  font-size: 0.875rem;
+  /* 14px */
+  opacity: 0.5;
+}
+.glass-input-modern {
+  background: rgba(255, 255, 255, 0.8);
+  backdrop-filter: blur(10px);
+  border: 1.5px solid rgba(255, 255, 255, 0.3);
+  border-radius: 12px;
+  padding: 12px 16px;
+  transition: all 0.3s ease;
+  background-color: var(--input-base-bg);
+}
+
+.glass-input-modern:focus {
+  background: rgba(255, 255, 255, 0.95);
+  border-color: var(--accent-color);
+  box-shadow: 0 0 0 3px color-mix(in oklab, var(--accent-color) 15%, transparent);
+}
+
+.theme-app-light .glass-input-modern {
+  --input-base-bg: #ffffff;
+}
+
+.theme-app-dark .glass-input-modern {
+  --input-base-bg: #121212;
+}
+
+.theme-standard-light .glass-input-modern {
+  --input-base-bg: #ffffff;
+}
+
+.theme-standard-dark .glass-input-modern {
+  --input-base-bg: #0f0f0f;
+}
+
+/* Legacy glass-select - now uses clean solid style (2026 redesign) */
+.glass-select {
+  background: var(--input-bg);
+  border: 1.5px solid var(--input-border);
+  border-radius: 10px;
+  padding: 12px 40px 12px 16px;
+  /* leave space for chevron */
+  color: var(--text-primary);
+  font-weight: 500;
+  appearance: none;
+  -webkit-appearance: none;
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+.glass-select:focus {
+  border-color: var(--accent-color);
+  outline: none;
+  box-shadow: 0 0 0 3px color-mix(in srgb, var(--accent-color) 15%, transparent);
+}

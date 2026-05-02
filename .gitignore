@@ -1,0 +1,60 @@
+# Logs
+logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+lerna-debug.log*
+
+node_modules
+dist
+dist-ssr
+*.local
+
+# Editor directories and files
+.vscode/*
+!.vscode/extensions.json
+.idea
+.DS_Store
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
+
+# Environment files (ignore in all folders)
+**/.env
+**/.env.*
+!**/.env.example
+
+# Test temp files
+backend/tests/.test-mongo-uri
+
+# Database dumps (may contain production data)
+dump/
+
+# Archive scripts (may contain hardcoded credentials)
+backend/scripts/archive/
+
+# Data & temp directories
+data/
+tmp/
+
+# Python cache
+**/__pycache__/
+**/*.pyc
+venv/
+.vercel
+
+# Process ID files
+*.pid
+
+# Debug/lint reports
+*-report.json
+*_report*.json
+api_lint.json
+lint_output.txt
+tsc_output.txt
+final_lint_check.txt
+css_headers.txt

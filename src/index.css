@@ -1,0 +1,40 @@
+@import "tailwindcss/base";
+@import "tailwindcss/components";
+@import "tailwindcss/utilities";
+
+/* Enhanced Dark Theme Contrast Fixes moved to bottom for precedence */
+
+/* ── Base ── */
+@import "./styles/base/globals.css";
+@import "./styles/base/scrollbar.css";
+@import "./styles/base/animations.css";
+@import "./styles/base/utilities.css";
+
+/* ── Themes ── */
+@import "./styles/themes/tokens.css";
+@import "./styles/themes/theme-app.css";
+@import "./styles/themes/theme-standard.css";
+@import "./styles/themes/theme-rose.css";
+@import "./styles/themes/theme-meeting.css";
+
+/* ── Layout ── */
+@import "./styles/layout/navigation.css";
+@import "./styles/layout/page-layout.css";
+@import "./styles/layout/overlays.css";
+
+/* ── Components ── */
+@import "./styles/components/buttons.css";
+@import "./styles/components/forms.css";
+@import "./styles/components/cards.css";
+@import "./styles/components/modals.css";
+@import "./styles/components/chat-bubbles.css";
+
+/* ── Features ── */
+@import "./styles/features/auth.css";
+@import "./styles/features/landing.css";
+@import "./styles/features/ai-assistant.css";
+@import "./styles/features/messages.css";
+@import "./styles/features/meeting-room.css";
+
+/* ── Overrides (MUST be last for precedence) ── */
+@import "./styles/overrides/dark-theme-precedence.css";

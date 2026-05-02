@@ -1,0 +1,523 @@
+/* ==========================
+   Messages Page - Floating Glass Panels (2026 Design)
+   Two distinct glass panels that float on the background
+   ========================== */
+
+/* Sidebar Glass Panel */
+.glass-messages-sidebar {
+  background: rgba(255, 255, 255, 0.03);
+  backdrop-filter: blur(20px) saturate(120%);
+  -webkit-backdrop-filter: blur(20px) saturate(120%);
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  box-shadow: 0 8px 32px rgba(0, 0, 0, 0.08);
+}
+
+.theme-app-light .glass-messages-sidebar,
+.theme-standard-light .glass-messages-sidebar {
+  background: rgba(255, 255, 255, 0.6);
+  border: 1px solid rgba(255, 255, 255, 0.3);
+}
+
+.theme-app-dark .glass-messages-sidebar,
+.theme-standard-dark .glass-messages-sidebar {
+  background: rgba(0, 0, 0, 0.3);
+  border: 1px solid rgba(255, 255, 255, 0.05);
+}
+
+/* Main Chat Glass Panel */
+.glass-messages-chat {
+  background: rgba(255, 255, 255, 0.03);
+  backdrop-filter: blur(20px) saturate(120%);
+  -webkit-backdrop-filter: blur(20px) saturate(120%);
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  box-shadow: 0 8px 32px rgba(0, 0, 0, 0.08);
+}
+
+.theme-app-light .glass-messages-chat,
+.theme-standard-light .glass-messages-chat {
+  background: rgba(255, 255, 255, 0.5);
+  border: 1px solid rgba(255, 255, 255, 0.3);
+}
+
+.theme-app-dark .glass-messages-chat,
+.theme-standard-dark .glass-messages-chat {
+  background: rgba(0, 0, 0, 0.25);
+  border: 1px solid rgba(255, 255, 255, 0.05);
+}
+
+/* Chat Header - High Frost */
+.glass-messages-header {
+  background: rgba(255, 255, 255, 0.08);
+  backdrop-filter: blur(40px);
+  -webkit-backdrop-filter: blur(40px);
+  border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+.theme-app-light .glass-messages-header,
+.theme-standard-light .glass-messages-header {
+  background: rgba(255, 255, 255, 0.7);
+  border-bottom: 1px solid rgba(0, 0, 0, 0.05);
+}
+
+.theme-app-dark .glass-messages-header,
+.theme-standard-dark .glass-messages-header {
+  background: rgba(0, 0, 0, 0.4);
+  border-bottom: 1px solid rgba(255, 255, 255, 0.05);
+}
+
+/* Messages Body - Subtle Background */
+.glass-messages-body {
+  background: rgba(0, 0, 0, 0.02);
+}
+
+.theme-app-dark .glass-messages-body,
+.theme-standard-dark .glass-messages-body {
+  background: rgba(0, 0, 0, 0.15);
+}
+
+/* Input Area */
+.glass-messages-input {
+  background: rgba(255, 255, 255, 0.06);
+  backdrop-filter: blur(20px);
+  -webkit-backdrop-filter: blur(20px);
+  border-top: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+.theme-app-light .glass-messages-input,
+.theme-standard-light .glass-messages-input {
+  background: rgba(255, 255, 255, 0.6);
+  border-top: 1px solid rgba(0, 0, 0, 0.05);
+}
+
+.theme-app-dark .glass-messages-input,
+.theme-standard-dark .glass-messages-input {
+  background: rgba(0, 0, 0, 0.3);
+  border-top: 1px solid rgba(255, 255, 255, 0.05);
+}
+
+/* Legacy WhatsApp background - kept for compatibility */
+.wa-chat-background {
+  background-color: #efeae2;
+  background-image: url("data:image/svg+xml,%3Csvg width='60' height='60' viewBox='0 0 60 60' xmlns='http://www.w3.org/2000/svg'%3E%3Cg fill='none' fill-rule='evenodd'%3E%3Cg fill='%23d4cdc4' fill-opacity='0.4'%3E%3Cpath d='M36 34v-4h-2v4h-4v2h4v4h2v-4h4v-2h-4zm0-30V0h-2v4h-4v2h4v4h2V6h4V4h-4zM6 34v-4H4v4H0v2h4v4h2v-4h4v-2H6zM6 4V0H4v4H0v2h4v4h2V6h4V4H6z'/%3E%3C/g%3E%3C/g%3E%3C/svg%3E");
+}
+
+.dark .wa-chat-background,
+.theme-app-dark .wa-chat-background,
+.theme-standard-dark .wa-chat-background {
+  background-color: #0b141a;
+  background-image: url("data:image/svg+xml,%3Csvg width='60' height='60' viewBox='0 0 60 60' xmlns='http://www.w3.org/2000/svg'%3E%3Cg fill='none' fill-rule='evenodd'%3E%3Cg fill='%23182229' fill-opacity='0.6'%3E%3Cpath d='M36 34v-4h-2v4h-4v2h4v4h2v-4h4v-2h-4zm0-30V0h-2v4h-4v2h4v4h2V6h4V4h-4zM6 34v-4H4v4H0v2h4v4h2v-4h4v-2H6zM6 4V0H4v4H0v2h4v4h2V6h4V4H6z'/%3E%3C/g%3E%3C/g%3E%3C/svg%3E");
+}
+
+/* ==========================
+   WhatsApp-Style Chat List
+   ========================== */
+.wa-chat-list {
+  background: #ffffff;
+}
+
+.dark .wa-chat-list {
+  background: #111b21;
+}
+
+/* Chat list item - WhatsApp style */
+.wa-chat-item {
+  display: flex;
+  align-items: center;
+  padding: 12px 16px;
+  cursor: pointer;
+  border-bottom: 1px solid rgba(0, 0, 0, 0.06);
+  transition: background-color 0.15s ease;
+}
+
+.wa-chat-item:hover {
+  background: #f5f6f6;
+}
+
+.dark .wa-chat-item {
+  border-bottom: 1px solid rgba(255, 255, 255, 0.06);
+}
+
+.dark .wa-chat-item:hover {
+  background: rgba(255, 255, 255, 0.05);
+}
+
+/* Selected chat - glass inset style */
+.wa-chat-item.selected {
+  background: rgba(0, 0, 0, 0.06);
+}
+
+.dark .wa-chat-item.selected {
+  background: rgba(255, 255, 255, 0.08);
+}
+
+/* Chat avatar */
+.wa-chat-avatar {
+  width: 49px;
+  height: 49px;
+  border-radius: 50%;
+  background: linear-gradient(135deg, #00a884, #25d366);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: white;
+  font-weight: 500;
+  font-size: 18px;
+  flex-shrink: 0;
+  margin-right: 12px;
+}
+
+.wa-chat-avatar img {
+  width: 100%;
+  height: 100%;
+  border-radius: 50%;
+  object-fit: cover;
+}
+
+/* Online indicator */
+.wa-online-indicator {
+  position: absolute;
+  bottom: 2px;
+  right: 2px;
+  width: 12px;
+  height: 12px;
+  background: #25d366;
+  border-radius: 50%;
+  border: 2px solid #ffffff;
+}
+
+.dark .wa-online-indicator {
+  border-color: #111b21;
+}
+
+/* Chat info */
+.wa-chat-info {
+  flex: 1;
+  min-width: 0;
+  padding-right: 8px;
+}
+
+.wa-chat-name {
+  font-size: 16px;
+  font-weight: 400;
+  color: #111b21;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.dark .wa-chat-name {
+  color: #e9edef;
+}
+
+.wa-chat-preview {
+  font-size: 14px;
+  color: #667781;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  margin-top: 2px;
+}
+
+.dark .wa-chat-preview {
+  color: #8696a0;
+}
+
+/* Chat meta (time, unread) */
+.wa-chat-meta {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
+  gap: 4px;
+}
+
+.wa-chat-time {
+  font-size: 12px;
+  color: #667781;
+}
+
+.dark .wa-chat-time {
+  color: #8696a0;
+}
+
+.wa-chat-time.unread {
+  color: #25d366;
+}
+
+.wa-unread-badge {
+  background: #25d366;
+  color: #ffffff;
+  font-size: 12px;
+  font-weight: 500;
+  min-width: 20px;
+  height: 20px;
+  border-radius: 10px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 0 6px;
+}
+
+/* ==========================
+   WhatsApp-Style Input Area
+   ========================== */
+.wa-input-container {
+  display: flex;
+  align-items: flex-end;
+  gap: 8px;
+  padding: 10px 16px;
+  background: #f0f2f5;
+}
+
+.dark .wa-input-container {
+  background: #1f2c33;
+}
+
+.wa-input-field {
+  flex: 1;
+  background: #ffffff;
+  border: none;
+  border-radius: 8px;
+  padding: 10px 12px;
+  font-size: 15px;
+  min-height: 42px;
+  max-height: 100px;
+  resize: none;
+  outline: none;
+}
+
+.dark .wa-input-field {
+  background: #2a3942;
+  color: #e9edef;
+}
+
+.wa-input-field::placeholder {
+  color: #8696a0;
+}
+
+.wa-input-btn {
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #54656f;
+  cursor: pointer;
+  transition: color 0.15s ease;
+}
+
+.wa-input-btn:hover {
+  color: #00a884;
+}
+
+.dark .wa-input-btn {
+  color: #8696a0;
+}
+
+.dark .wa-input-btn:hover {
+  color: #00a884;
+}
+
+.wa-send-btn {
+  background: #00a884;
+  color: #ffffff;
+}
+
+.wa-send-btn:hover {
+  background: #008c72;
+  color: #ffffff;
+}
+
+/* ==========================
+   Date Separator
+   ========================== */
+.wa-date-separator {
+  display: flex;
+  justify-content: center;
+  padding: 8px 0;
+}
+
+.wa-date-separator span {
+  background: rgba(255, 255, 255, 0.9);
+  padding: 6px 12px;
+  border-radius: 8px;
+  font-size: 12.5px;
+  color: #54656f;
+  box-shadow: 0 1px 1px rgba(0, 0, 0, 0.08);
+}
+
+.dark .wa-date-separator span {
+  background: #1f2c33;
+  color: #8696a0;
+}
+/* ==========================
+   Group Chat Liquid Glass Additions
+   ========================== */
+.glass-chat-container {
+  background: var(--glass-bg);
+  backdrop-filter: blur(24px);
+  -webkit-backdrop-filter: blur(24px);
+  border: 1px solid var(--glass-border);
+  border-radius: 16px;
+}
+
+.glass-group-info {
+  background: color-mix(in oklab, var(--accent-color) 5%, transparent);
+  backdrop-filter: blur(16px);
+  -webkit-backdrop-filter: blur(16px);
+  border-radius: 16px;
+  padding: 12px 16px;
+}
+
+/* Legacy glass-message-group - now solid for better readability (2026 redesign) */
+.glass-message-group {
+  background: rgba(0, 0, 0, 0.03);
+  border: 1px solid rgba(0, 0, 0, 0.06);
+  border-radius: 12px;
+  margin: 8px 0;
+  padding: 12px 16px;
+}
+
+.theme-app-dark .glass-message-group,
+.theme-standard-dark .glass-message-group {
+  background: rgba(255, 255, 255, 0.04);
+  border: 1px solid rgba(255, 255, 255, 0.06);
+}
+
+.glass-sender-name {
+  color: var(--accent-color);
+  font-weight: 600;
+  font-size: 12px;
+  margin-bottom: 4px;
+}
+
+.glass-actions-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 12px;
+  padding: 16px;
+}
+
+/* Messages page action styles (WhatsApp/Instagram-like) */
+.messages-header-action {
+  background: var(--glass-bg);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  border: 1px solid var(--glass-border);
+  border-radius: 50%;
+  width: 40px;
+  height: 40px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: all 0.3s ease;
+}
+
+.messages-header-action:hover {
+  background: color-mix(in oklab, var(--accent-color) 10%, transparent);
+  transform: scale(1.05);
+}
+
+.glass-floating-action {
+  position: fixed;
+  bottom: 80px;
+  right: 20px;
+  width: 56px;
+  height: 56px;
+  border-radius: 50%;
+  background: var(--accent-color);
+  color: white;
+  box-shadow: 0 8px 24px color-mix(in oklab, var(--accent-color) 30%, transparent);
+  z-index: 100;
+}
+
+/* ==========================
+   Messages Actions Menu (Kebab Menu)
+   ========================== */
+
+.messages-actions-menu {
+  /* Glass morphism with Arctic Ice style */
+  backdrop-filter: blur(25px) saturate(180%);
+  -webkit-backdrop-filter: blur(25px) saturate(180%);
+  box-shadow:
+    0 10px 40px rgba(0, 0, 0, 0.15),
+    0 0 0 1px rgba(255, 255, 255, 0.1) inset;
+}
+
+.dark .messages-actions-menu {
+  box-shadow:
+    0 10px 40px rgba(0, 0, 0, 0.4),
+    0 0 0 1px rgba(255, 255, 255, 0.05) inset;
+}
+
+/* Menu item hover glow effect */
+.messages-actions-menu .menu-item {
+  position: relative;
+  overflow: hidden;
+}
+
+.messages-actions-menu .menu-item::before {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(90deg,
+      transparent,
+      rgba(255, 255, 255, 0.1),
+      transparent);
+  transform: translateX(-100%);
+  transition: transform 0.4s ease;
+}
+
+.messages-actions-menu .menu-item:hover::before {
+  transform: translateX(100%);
+}
+
+/* Menu item icon container */
+.messages-actions-menu .menu-item-icon {
+  transition: all 0.2s ease;
+}
+
+.messages-actions-menu .menu-item:hover .menu-item-icon {
+  background: rgba(255, 255, 255, 0.15);
+  transform: scale(1.05);
+}
+
+.dark .messages-actions-menu .menu-item:hover .menu-item-icon {
+  background: rgba(255, 255, 255, 0.1);
+}
+
+/* Rose theme menu styling */
+.rose .messages-actions-menu {
+  background: rgba(255, 240, 245, 0.9);
+  border-color: rgba(255, 182, 193, 0.3);
+}
+
+.rose .messages-actions-menu .menu-item:hover {
+  background: rgba(255, 182, 193, 0.2);
+}
+
+.rose .messages-actions-menu .menu-item-icon {
+  background: rgba(255, 182, 193, 0.15);
+}
+
+/* Submenu panel styling */
+.submenu-panel {
+  z-index: 60;
+}
+
+/* Focus mode active indicator */
+.messages-focus-mode-active {
+  animation: focusPulse 2s ease-in-out infinite;
+}
+
+@keyframes focusPulse {
+
+  0%,
+  100% {
+    box-shadow: 0 0 0 0 rgba(34, 197, 94, 0.4);
+  }
+
+  50% {
+    box-shadow: 0 0 0 4px rgba(34, 197, 94, 0);
+  }
+}

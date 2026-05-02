@@ -1,0 +1,190 @@
+/* Standard Theme Overrides */
+.theme-standard-light,
+.theme-standard-dark {
+  /* Background colors */
+  background-color: var(--bg-primary);
+  color: var(--text-primary);
+}
+
+.theme-standard-light .bg-white,
+.theme-standard-dark .bg-white {
+  background-color: var(--bg-primary) !important;
+}
+
+.theme-standard-light .dark\:bg-brown-800,
+.theme-standard-dark .dark\:bg-brown-800 {
+  background-color: var(--bg-secondary) !important;
+}
+
+.theme-standard-light .bg-brown-50,
+.theme-standard-dark .bg-brown-50 {
+  background-color: var(--bg-secondary) !important;
+}
+
+.theme-standard-light .dark\:bg-brown-700,
+.theme-standard-dark .dark\:bg-brown-700 {
+  background-color: var(--bg-tertiary) !important;
+}
+
+.theme-standard-light .bg-brown-100,
+.theme-standard-dark .bg-brown-100 {
+  background-color: var(--bg-tertiary) !important;
+}
+
+/* Text colors */
+.theme-standard-light .text-brown-900,
+.theme-standard-dark .text-brown-900 {
+  color: var(--text-primary) !important;
+}
+
+.theme-standard-light .dark\:text-brown-100,
+.theme-standard-dark .dark\:text-brown-100 {
+  color: var(--text-primary) !important;
+}
+
+.theme-standard-light .text-brown-700,
+.theme-standard-dark .text-brown-700 {
+  color: var(--text-secondary) !important;
+}
+
+.theme-standard-light .dark\:text-brown-300,
+.theme-standard-dark .dark\:text-brown-300 {
+  color: var(--text-secondary) !important;
+}
+
+.theme-standard-light .text-brown-600,
+.theme-standard-dark .text-brown-600 {
+  color: var(--text-tertiary) !important;
+}
+
+.theme-standard-light .dark\:text-brown-400,
+.theme-standard-dark .dark\:text-brown-400 {
+  color: var(--text-tertiary) !important;
+}
+
+/* Border colors */
+.theme-standard-light .border-brown-200,
+.theme-standard-dark .border-brown-200 {
+  border-color: var(--border-primary) !important;
+}
+
+.theme-standard-light .dark\:border-brown-700,
+.theme-standard-dark .dark\:border-brown-700 {
+  border-color: var(--border-primary) !important;
+}
+
+/* Never remap explicit divider-black utility in standard light */
+.theme-standard-light .divider-black {
+  background-color: #000 !important;
+}
+
+.theme-standard-light .border-brown-300,
+.theme-standard-dark .border-brown-300 {
+  border-color: var(--border-secondary) !important;
+}
+
+.theme-standard-light .dark\:border-brown-600,
+.theme-standard-dark .dark\:border-brown-600 {
+  border-color: var(--border-secondary) !important;
+}
+
+/* Accent colors - keep gradients for buttons but use standard colors */
+.theme-standard-light .bg-gradient-brown,
+.theme-standard-dark .bg-gradient-brown {
+  background: var(--accent-primary) !important;
+}
+
+/* Limit hover color swap to interactive elements only (avoid section hover shifts) */
+.theme-standard-light button.bg-gradient-brown:hover,
+.theme-standard-light a.bg-gradient-brown:hover,
+.theme-standard-dark button.bg-gradient-brown:hover,
+.theme-standard-dark a.bg-gradient-brown:hover {
+  background: var(--accent-secondary) !important;
+}
+
+/* Ensure brown solid buttons in Standard Dark (not gray) */
+.theme-standard-dark .bg-brown-600 {
+  background-color: var(--accent-primary) !important;
+  border-color: var(--accent-primary) !important;
+}
+
+.theme-standard-dark .hover\:bg-brown-700:hover {
+  background-color: color-mix(in oklab, var(--accent-primary) 85%, black) !important;
+}
+
+.theme-standard-light .bg-gradient-silver,
+.theme-standard-dark .bg-gradient-silver {
+  background: var(--text-tertiary) !important;
+}
+
+.theme-standard-light .bg-gradient-accent,
+.theme-standard-dark .bg-gradient-accent {
+  background: var(--accent-secondary) !important;
+}
+
+/* Hover states */
+.theme-standard-light .hover\:bg-brown-50:hover,
+.theme-standard-dark .hover\:bg-brown-50:hover {
+  background-color: var(--bg-secondary) !important;
+}
+
+.theme-standard-light .dark\:hover\:bg-brown-700:hover,
+.theme-standard-dark .dark\:hover\:bg-brown-700:hover {
+  background-color: var(--bg-tertiary) !important;
+}
+
+.theme-standard-light .hover\:bg-brown-100:hover,
+.theme-standard-dark .hover\:bg-brown-100:hover {
+  background-color: var(--bg-tertiary) !important;
+}
+
+/* Focus states */
+.theme-standard-light .focus\:ring-brown-500:focus,
+.theme-standard-dark .focus\:ring-brown-500:focus {
+  --tw-ring-color: var(--accent-primary) !important;
+}
+
+/* Status colors */
+.theme-standard-light .text-green-500,
+.theme-standard-dark .text-green-500,
+.theme-standard-light .text-green-600,
+.theme-standard-dark .text-green-600 {
+  color: var(--success) !important;
+}
+
+.theme-standard-light .text-red-500,
+.theme-standard-dark .text-red-500,
+.theme-standard-light .text-red-600,
+.theme-standard-dark .text-red-600 {
+  color: var(--error) !important;
+}
+
+.theme-standard-light .text-yellow-500,
+.theme-standard-dark .text-yellow-500 {
+  color: var(--warning) !important;
+}
+
+/* Special gradient backgrounds for standard themes */
+.theme-standard-light .bg-gradient-warm,
+.theme-standard-dark .bg-gradient-warm {
+  background: linear-gradient(135deg, var(--bg-secondary) 0%, var(--bg-tertiary) 100%) !important;
+}
+
+/* Scrollbar for standard themes */
+.theme-standard-light ::-webkit-scrollbar-thumb,
+.theme-standard-dark ::-webkit-scrollbar-thumb,
+.theme-app-light ::-webkit-scrollbar-thumb,
+.theme-app-dark ::-webkit-scrollbar-thumb {
+  background: #ffffff;
+}
+
+.theme-standard-light ::-webkit-scrollbar-thumb:hover,
+.theme-standard-dark ::-webkit-scrollbar-thumb:hover,
+.theme-app-light ::-webkit-scrollbar-thumb:hover,
+.theme-app-dark ::-webkit-scrollbar-thumb:hover {
+  background: #e5e7eb;
+}
+
+.rtl .text-left {
+  text-align: right;
+}
