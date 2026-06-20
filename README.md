@@ -1,8 +1,27 @@
 # StudyNest
 
-A full-stack study partner matching and collaboration platform. Students discover compatible partners, share notes, join live study sessions, video-call each other, and get AI-powered study assistance — all in one place.
+An AI-assisted collaborative study platform. Students find compatible study partners, chat in real time, meet in voice/video study rooms with screen sharing, schedule sessions, share notes, and get help from a Gemini-powered AI study assistant — all in one place.
 
 **Production:** https://studynest.dev
+
+---
+
+## Screenshots
+
+> _Screenshots coming soon._
+>
+> <!-- Add images under docs/screenshots/ and reference them here, e.g.:
+> ![Dashboard](docs/screenshots/dashboard.png)
+> ![Study room](docs/screenshots/study-room.png) -->
+
+---
+
+## At a glance
+
+- **100+** REST endpoints · **100+** Socket.IO events · **20** data models
+- **125** passing integration tests (Jest + Supertest, in-memory MongoDB)
+- Piloted with **44 students** — 86% reported high satisfaction, and 95% said the AI study assistant improved how they study
+- Bilingual **EN/AR** Progressive Web App
 
 ---
 
@@ -49,8 +68,8 @@ A full-stack study partner matching and collaboration platform. Students discove
 npm install
 
 # Install backend dependencies
-cd backend && npm install && cp .env.local .env
-# Edit backend/.env with your credentials
+cd backend && npm install && cp .env.example .env
+# Edit backend/.env with your own credentials — never commit real keys
 cd ..
 
 # Start both services
@@ -68,7 +87,7 @@ npm run stop:dev
 **Terminal 1 — Backend:**
 ```bash
 cd backend
-cp .env.local .env   # configure credentials
+cp .env.example .env   # then fill in your own credentials
 npm start            # or: npm run dev  (nodemon auto-reload)
 ```
 
@@ -119,6 +138,8 @@ Vite proxies `/api` and `/socket.io` → `http://localhost:3001`.
 ---
 
 ## Environment Variables
+
+Both the root and `backend/` directories ship a committed **`.env.example`** template. Copy each to `.env` and fill in your own values — `.env` files are gitignored and **real keys are never committed**. The keys below are reproduced from those templates with placeholder values.
 
 ### Backend (`backend/.env`)
 
@@ -218,14 +239,15 @@ StudyNest/
 
 ## Core Features
 
-- **Partner discovery** — filter by subjects, level, style, country, schedule; AI compatibility scoring
+- **Partner discovery** — algorithmic multi-factor matching: filter and score compatibility by subjects, level, study style, country, and schedule
 - **Real-time chat** — DMs + group conversations; text, image, file, and voice messages (live canvas waveform, cancel/send controls); typing indicators, read receipts, pin/archive/mute; invite cards for rooms/sessions/notes
 - **Study sessions** — schedule, join, start/end; public/partners/specific visibility; deep-link sharing
 - **Video meetings** — instant WebRTC calls from chat; host/co-host/participant roles; HD screen share (1920×1080); voice activity indicator; in-call chat; recording signaling; heartbeat/reconnect
 - **Notes** — markdown notes with visibility controls; likes, comments, bookmarks; file attachments up to 100 MB; deep-link sharing
-- **AI assistant** — Gemini chat, file analysis, study plan generation, note title generation, voice-to-text, in-meeting AI panel
+- **AI study assistant** — Gemini-powered: chat, document & image analysis, study-plan generation, flashcards, note-title generation, voice-to-text, and an in-meeting AI panel. _Gemini powers the study assistant only — partner matching uses a separate rule-based multi-factor scorer, not an LLM._
 - **Streaks & activity** — 30-min daily goal unlocks +1 streak; tracked on all authenticated pages; 24h window; weekly activity chart; milestone notifications
 - **Notifications** — in-app + real-time socket + browser system notifications; per-category preferences; scheduled session reminders; security events (`login_recorded`, `security_new_device_login`, `security_alert`) always fire regardless of user prefs
+- **Auth & security** — JWT access tokens with refresh-token rotation, role-based access control (RBAC), email verification, and automatic account lockout on repeated failures
 - **2FA** — email OTP, TOTP app, SMS; trusted devices bypass 2FA
 - **PWA** — service worker, web push tokens, offline support
 
@@ -280,7 +302,7 @@ Full event reference: see [CLAUDE-REFERENCE.md §3](CLAUDE-REFERENCE.md).
 cd backend && npm test
 ```
 
-Jest 29 + Supertest + in-memory MongoDB. No real database needed. Tests cover auth, users, notes, sessions, messages, partners, and meeting state.
+**125 passing tests** on Jest 29 + Supertest + in-memory MongoDB. No real database needed. Tests cover auth, users, notes, sessions, messages, partners, and meeting state.
 
 ---
 
