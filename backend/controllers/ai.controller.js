@@ -825,53 +825,6 @@ const analyzeFile = async (req, res) => {
   }
 };
 
-const calculateMatch = async (req, res) => {
-  const { targetUserId } = req.body;
-
-  if (!targetUserId) {
-    return res.status(400).json({ success: false, error: { code: 'MISSING_TARGET_USER', message: 'Target user ID is required' } });
-  }
-
-  try {
-    const User = require('../models/User');
-    const currentUser = await User.findById(req.user._id);
-    const targetUser = await User.findById(targetUserId);
-    if (!currentUser || !targetUser) {
-      return res.status(404).json({ success: false, error: { code: 'USER_NOT_FOUND', message: 'User not found' } });
-    }
-
-    let percentage = 75;
-    let reasoning = 'Rule-based fallback';
-    if (geminiModel) {
-      const prompt = `Calculate compatibility between these two students for study partnership:\n\nStudent 1:\n- Subjects: ${(currentUser.subjects || []).join(', ')}\n- Learning Style: ${currentUser.learningStyle || currentUser.studyStyle}\n- Study Level: ${currentUser.level || currentUser.studyLevel}\n- University: ${currentUser.university || currentUser.institution || ''}\n- Interests: ${(currentUser.interests || []).join(', ')}\n- Age: ${currentUser.age || ''}\n\nStudent 2:\n- Subjects: ${(targetUser.subjects || []).join(', ')}\n- Learning Style: ${targetUser.learningStyle || targetUser.studyStyle}\n- Study Level: ${targetUser.level || targetUser.studyLevel}\n- University: ${targetUser.university || targetUser.institution || ''}\n- Interests: ${(targetUser.interests || []).join(', ')}\n- Age: ${targetUser.age || ''}\n\nReturn ONLY a number between 50-95 representing their study compatibility percentage.`;
-      try {
-        const result = await geminiModel.generateContent(prompt);
-        const text = result.response.text();
-        const match = text.match(/\d+/);
-        if (match) {
-          percentage = Math.min(95, Math.max(50, parseInt(match[0], 10)));
-          reasoning = text;
-        }
-      } catch (_e) {
-        // ignore and use fallback below
-      }
-    }
-
-    if (!percentage) {
-      const subjects1 = new Set(currentUser.subjects || []);
-      const subjects2 = new Set(targetUser.subjects || []);
-      const common = [...subjects1].filter(s => subjects2.has(s));
-      const base = 50 + Math.min(45, common.length * 10);
-      percentage = Math.round(base);
-    }
-
-    return res.status(200).json({ success: true, percentage, reasoning });
-  } catch (e) {
-    logger.error('AI matching error:', e.message);
-    return res.status(200).json({ success: true, percentage: 75 });
-  }
-};
-
 const voiceToText = async (req, res) => {
   res.status(200).json({ success: true, text: 'Voice-to-text conversion will be implemented' });
 };
@@ -906,7 +859,6 @@ module.exports = {
   generateTitle,
   studyPlan,
   analyzeFile,
-  calculateMatch,
   voiceToText,
   askQuestion,
   testGemini,

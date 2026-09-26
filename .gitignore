@@ -34,9 +34,6 @@ backend/tests/.test-mongo-uri
 # Database dumps (may contain production data)
 dump/
 
-# Archive scripts (may contain hardcoded credentials)
-backend/scripts/archive/
-
 # Data & temp directories
 data/
 tmp/

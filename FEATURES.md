@@ -160,7 +160,7 @@ Files: `backend/controllers/users.controller.js`, `backend/models/User.js` (`sea
 
 - Browse users with filters: subjects, level, style, location, schedule
 - Compatibility percentage displayed per user
-- AI-calculated match score via `POST /api/ai/calculate-match`
+- Match score computed in `partners.controller.js` (`calculateMatchPercentage`), no AI call
 - Versioned cache (5 min); invalidated on profile updates
 
 Files: `backend/controllers/partners.controller.js`, `src/components/pages/FindPartners/`
@@ -188,9 +188,9 @@ Files: `backend/controllers/partners.controller.js`, `src/hooks/usePartnerReques
 Files: `backend/controllers/partners.controller.js`
 
 ### Compatibility Scoring
-✅ **Complete** — calculated via Gemini AI in Node backend
+✅ **Complete** — rule-based, computed in the Node backend
 
-Factors weighted: subject overlap, level match, study style, schedule overlap, bio similarity, activity level. Called on demand via `POST /api/ai/calculate-match`.
+A rule-based weighted score computed in our own code, never fetched from a model. Factors: subject overlap (30%), learning style (20%), institution (15%), location (15%, country plus same city), interests (10%), age proximity (5%), language (5%). Academic level filters who appears in discovery; it does not contribute to the score. Availability is collected at onboarding but is not read by discovery or suggestions.
 
 ---
 
@@ -464,12 +464,12 @@ Files: `backend/controllers/ai.controller.js`, `src/components/pages/AIAssistant
 ### Compatibility Scoring
 ✅ **Complete**
 
-`POST /api/ai/calculate-match` — AI-calculated compatibility % between two users based on subjects, style, schedule, bio, activity.
+Computed by `calculateMatchPercentage` in `backend/controllers/partners.controller.js`. Both `/partners/discover` and `/partners/suggestions` use it. There is no AI endpoint for compatibility.
 
 ### Partner Matching Algorithm
-✅ **Complete** — runs in Node backend via Gemini API
+✅ **Complete** — pure arithmetic in the Node backend, no model call
 
-Factors: subject overlap (35%), level (20%), study style (15%), schedule (15%), bio similarity (10%), activity (5%).
+Factors: subject overlap (30%), learning style (20%), institution (15%), location (15%, country plus same city), interests (10%), age proximity (5%), language (5%). These sum to 100. Academic level, schedule and bio are NOT scored.
 
 ---
 

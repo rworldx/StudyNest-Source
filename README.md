@@ -19,7 +19,7 @@ An AI-assisted collaborative study platform. Students find compatible study part
 ## At a glance
 
 - **100+** REST endpoints · **100+** Socket.IO events · **20** data models
-- **125** passing integration tests (Jest + Supertest, in-memory MongoDB)
+- **139** passing backend tests (Jest + Supertest, in-memory MongoDB): 125 integration and 14 unit
 - Piloted with **44 students** — 86% reported high satisfaction, and 95% said the AI study assistant improved how they study
 - Bilingual **EN/AR** Progressive Web App
 
@@ -239,7 +239,7 @@ StudyNest/
 
 ## Core Features
 
-- **Partner discovery** — algorithmic multi-factor matching: filter and score compatibility by subjects, level, study style, country, and schedule
+- **Partner discovery** — a rule-based weighted score over seven profile factors: subjects, learning style, institution, location, interests, age and language. Academic level filters who appears in the results; it is not part of the score
 - **Real-time chat** — DMs + group conversations; text, image, file, and voice messages (live canvas waveform, cancel/send controls); typing indicators, read receipts, pin/archive/mute; invite cards for rooms/sessions/notes
 - **Study sessions** — schedule, join, start/end; public/partners/specific visibility; deep-link sharing
 - **Video meetings** — instant WebRTC calls from chat; host/co-host/participant roles; HD screen share (1920×1080); voice activity indicator; in-call chat; recording signaling; heartbeat/reconnect
@@ -302,7 +302,7 @@ Full event reference: see [CLAUDE-REFERENCE.md §3](CLAUDE-REFERENCE.md).
 cd backend && npm test
 ```
 
-**125 passing tests** on Jest 29 + Supertest + in-memory MongoDB. No real database needed. Tests cover auth, users, notes, sessions, messages, partners, and meeting state.
+**139 passing tests** on Jest 29 + Supertest + in-memory MongoDB, 125 integration and 14 unit. No real database needed. Tests cover auth, users, notes, sessions, messages, partners, and meeting state.
 
 ---
 

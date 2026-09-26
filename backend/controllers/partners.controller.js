@@ -402,22 +402,20 @@ const getSuggestions = async (req, res) => {
     .select('username nickname profileImage institution university subjects learningStyle location age language interests')
     .limit(limit * 2);
 
-  suggestions = await Promise.all(suggestions.map(async (user) => {
-    const baseObj = user.toObject();
-    let matchPercentage = calculateMatchPercentage(currentUser, user);
-    try {
-      const axios = require('axios');
-      const apiBase = process.env.INTERNAL_API_URL || process.env.API_BASE_URL || `http://localhost:${process.env.PORT || 3001}`;
-      const resp = await axios.post(
-        `${apiBase}/api/ai/calculate-match`,
-        { targetUserId: user._id },
-        { headers: { Authorization: req.headers.authorization } }
-      );
-      if (resp.data && resp.data.success && typeof resp.data.percentage === 'number') {
-        matchPercentage = resp.data.percentage;
-      }
-    } catch (_e) { /* ignore */ }
-    return { ...baseObj, matchPercentage, age: user.age };
+  // One scoring path, the same one /discover uses.
+  //
+  // This used to compute the weighted score and then overwrite it with a
+  // number from POST /api/ai/calculate-match, which asked Gemini to return
+  // "a number between 50-95". A generated number is not a measurement: it
+  // could not be explained to the student it described, two students with
+  // identical profiles could score differently, and the call it depended on
+  // was wrapped in a silent catch, so the list quietly changed meaning
+  // whenever the model was slow or unavailable. It also cost one HTTP
+  // round-trip per suggested user.
+  suggestions = suggestions.map((user) => ({
+    ...user.toObject(),
+    matchPercentage: calculateMatchPercentage(currentUser, user),
+    age: user.age,
   }));
 
   suggestions = suggestions.sort((a, b) => b.matchPercentage - a.matchPercentage).slice(0, limit);
